@@ -14,16 +14,15 @@
 
 <details><summary><strong><a href="Verification">Verification</a></strong></summary>
 
-   <details><summary><strong>Patch Tests</strong></summary>
+   * <details><summary><strong>Patch Tests</strong></summary>
    
-   * [Patch Test 1](Patch-Test-1)
-   
-   </details>
+      * [Patch Test 1](Patch-Test-1)
+      </details>
 
-   <details><summary><strong>Manufactured Solutions</strong></summary>
-   </details>
-   <details><summary><strong>Analytical Solutions</strong></summary>
-   </details>
+   * <details><summary><strong>Manufactured Solutions</strong></summary></details>
+
+   * <details><summary><strong>Analytical Solutions</strong></summary></details>
+
 </details>
 
 <details><summary><strong><a href="Developer-Guide">Developer Guide</a></strong></summary>
