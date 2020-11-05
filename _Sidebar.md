@@ -20,4 +20,4 @@
 
 ## [Developer Guide](Developer-Guide)
 
-[Creating test cases](Creating-Test-Cases)
+[Creating Test Cases](Creating-Test-Cases)
