@@ -1,31 +1,35 @@
-## [Home](home)
+<details><summary><strong><a href="Home">Home</a></strong></summary>
 
-[Contributors](Contributors)
+   * [Contributors](Contributors)
 
-## [User Guide](User-Guide)
-
-[Getting Started](Getting-Started)
-
-[Features](Features)
-
-
-## [Verification](Verification)
-
-<details>
-
-<summary></summary>
-
-### Patch tests
-
-[Patch Test 1](Patch-Test-1)
-
-### Manufactured Solutions
-
-### Analytical Solutions
 </details>
 
-## [Developer Guide](Developer-Guide)
+<details><summary><strong><a href="User-Guide">User Guide</a></strong></summary>
 
-[Function Header Comments](Function-Header-Comments)
+   * [Getting Started](Getting-Started)
 
-[Creating Test Cases](Creating-Test-Cases)
+   * [Features](Features)
+
+</details>
+
+<details><summary><strong><a href="Verification">Verification</a></strong></summary>
+
+   <details><summary><strong>Patch Tests</strong></summary>
+   
+   * [Patch Test 1](Patch-Test-1)
+   
+   </details>
+
+   <details><summary><strong>Manufactured Solutions</strong></summary>
+   </details>
+   <details><summary><strong>Analytical Solutions</strong></summary>
+   </details>
+</details>
+
+<details><summary><strong><a href="Developer-Guide">Developer Guide</a></strong></summary>
+
+   * [Function Header Comments](Function-Header-Comments)
+
+   * [Creating Test Cases](Creating-Test-Cases)
+
+</details>
