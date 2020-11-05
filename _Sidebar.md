@@ -8,7 +8,12 @@
 
 [Features](Features)
 
+
 ## [Verification](Verification)
+
+<details>
+
+<summary></summary>
 
 ### Patch tests
 
@@ -17,6 +22,7 @@
 ### Manufactured Solutions
 
 ### Analytical Solutions
+</details>
 
 ## [Developer Guide](Developer-Guide)
 
