@@ -20,6 +20,6 @@
 
 ## [Developer Guide](Developer-Guide)
 
-[Function Header Comments](Function Header Comments)
+[Function Header Comments](Function-Header-Comments)
 
 [Creating Test Cases](Creating-Test-Cases)
