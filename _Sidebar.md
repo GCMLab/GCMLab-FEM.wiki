@@ -2,6 +2,11 @@
 
 [Contributors](Contributors)
 
+## User Guide
+
+Getting started
+Features
+
 ## [Verification](Verification)
 
 ### Patch tests
