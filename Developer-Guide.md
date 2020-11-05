@@ -1,1 +1,1 @@
-[Creating test cases](Creating test cases)
+[Creating Test Cases](Creating-test-cases)
