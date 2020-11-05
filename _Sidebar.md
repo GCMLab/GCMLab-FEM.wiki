@@ -2,9 +2,9 @@
 
 [Contributors](Contributors)
 
-## User Guide
+## [User Guide](User-Guide)
 
-Getting started
+[Getting Started](Getting-Started)
 
 [Features](Features)
 
@@ -16,7 +16,8 @@ Getting started
 
 ### Manufactured Solutions
 
+### Analytical Solutions
 
 ## Developer Guide
 
-Creating test cases
+[Creating test cases](Creating-Test-Cases)
