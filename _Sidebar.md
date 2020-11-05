@@ -6,7 +6,7 @@
 
 Getting started
 
-Features
+[Features](Features)
 
 ## [Verification](Verification)
 
