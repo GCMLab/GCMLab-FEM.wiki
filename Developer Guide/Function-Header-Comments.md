@@ -10,6 +10,7 @@ This formatting style is recognized by the help function in Matlab.
 
 The first line contains the function name (in all-caps) and a brief description of the function. 
 Anytime the function name is used in all-caps, Matlab automatically fixes the case and bolds it in the documentation from the help command.
+
 [[/Developer Guide/images/function-name.png]]
 
 Below that, the function usage is specified with each output defined in a separate paragraph. 
