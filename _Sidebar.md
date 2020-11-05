@@ -18,6 +18,6 @@
 
 ### Analytical Solutions
 
-## Developer Guide
+## [Developer Guide](Developer-Guide)
 
 [Creating test cases](Creating-Test-Cases)
