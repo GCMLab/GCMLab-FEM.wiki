@@ -1,3 +1,3 @@
-Code contributions have been provided by Robert Gracie, Endrina Rivas, Bruce Gee, Matin Parchei-Esfahani, Chris Ladubec, and Saeed Hatefi Ardakani. 
+Code contributions have been provided by Robert Gracie, Chris Ladubec, Matin Parchei-Esfahani, Endrina Rivas, Bruce Gee, Ali Ghavidel, and Saeed Hatefi Ardakani. 
 
-Thanks to Li Li and Ali Ghavidel who contributed by providing ideas for enhancing the software and created validation cases to test the model.
+Thanks to Li Li who contributed by providing ideas for enhancing the software and created validation cases to test the model.
