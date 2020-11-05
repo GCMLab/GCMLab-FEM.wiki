@@ -1,5 +1,5 @@
 [Home](home)
 
-[Contributors](Contributors)
+* [Contributors](Contributors)
 
 [Verification](Verification)
