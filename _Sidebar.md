@@ -31,4 +31,6 @@
 
    * [Creating Test Cases](Creating-Test-Cases)
 
+   * [Code Review Checklist](Code-Review-Checklist)
+
 </details>
