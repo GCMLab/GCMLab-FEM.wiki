@@ -1,4 +1,4 @@
-Unit tests performed on this code are documented here.
+Tests performed on this code are documented here.
 
 ## Patch Tests
 
