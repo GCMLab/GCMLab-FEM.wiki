@@ -25,7 +25,8 @@
 
    * <details><summary><strong>Analytical Solutions</strong></summary></details>
 
-      * [Analytical Solution A](1D  steady convection/ diffusion equation)
+      * [Analytical Solution A](Analytical-Solution-A)
+        (1D  steady convection/ diffusion equation)
       </details>
 
 </details>
