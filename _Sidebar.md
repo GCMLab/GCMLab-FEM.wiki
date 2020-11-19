@@ -17,6 +17,8 @@
    * <details><summary><strong>Patch Tests</strong></summary>
    
       * [Patch Test A](Patch-Test-A)
+      * [Patch Test B](Patch-Test-B)
+      * [Patch Test C](Patch-Test-C)
       </details>
 
    * <details><summary><strong>Manufactured Solutions</strong></summary></details>
