@@ -23,5 +23,7 @@ Vertical displacement: -0.0006y
 
 # Solution
 The displacements are prescribed so as to establish tensile stress (2 Pa) in the horizontal direction of the domain. 
-The total horizontal reaction force on the two vertical edges is 2 N on either edge. There is no vertical reaction force component.
+The total horizontal reaction force on the two vertical edges is 2 N on either edge. 
+There is no vertical reaction force component.
 The stress in the horizontal direction is 2 Pa and there is no stress in the vertical direction and no shear stress.
+Similarly, there is a strain of 0.002 m/m in the horizontal direction and no vertical or shear strains.
