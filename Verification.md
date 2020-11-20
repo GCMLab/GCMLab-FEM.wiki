@@ -11,4 +11,3 @@ Tests performed on this code are documented here.
 ## Manufactured Solutions
 
 ## Analytical Solutions
-[Analytical Solution A] (1D steady convection/ diffusion equation)
