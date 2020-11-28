@@ -21,9 +21,11 @@
       * [Patch Test C](Patch-Test-C)
       </details>
 
-   * <details><summary><strong>Manufactured Solutions</strong></summary></details>
+   * <details><summary><strong>Manufactured Solutions</strong></summary>
 
-   * <details><summary><strong>Analytical Solutions</strong></summary></details>
+      </details>
+
+   * <details><summary><strong>Analytical Solutions</strong></summary>
 
       * [Analytical Solution A](Analytical-Solution-A)
         (1D  steady convection/ diffusion equation)
