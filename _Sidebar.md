@@ -29,6 +29,9 @@
 
       * [Analytical Solution A](Analytical-Solution-A)
         (1D  steady convection/ diffusion equation)
+
+      * [Analytical Solution B](Analytical-Solution-B)
+        (2D  Poisson equation)
       </details>
 
 </details>
