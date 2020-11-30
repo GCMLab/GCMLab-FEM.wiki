@@ -17,3 +17,6 @@ Tests performed on this code are documented here.
 
 [Analytical Solution B](Analytical-Solution-B)
         (2D  Poisson equation)
+
+[Analytical Solution C](Analytical-Solution-C)
+        (Steady-State 2D Heat Transfer with Conduction)
