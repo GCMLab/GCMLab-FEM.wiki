@@ -34,6 +34,10 @@
         (2D  Poisson equation)
       </details>
 
+      * [Analytical Solution C](Analytical-Solution-C)
+        (Steady-State 2D Heat Transfer with Conduction)
+      </details>
+
 </details>
 
 <details><summary><strong><a href="Developer-Guide">Developer Guide</a></strong></summary>
