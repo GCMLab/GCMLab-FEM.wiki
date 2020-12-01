@@ -20,3 +20,6 @@ Tests performed on this code are documented here.
 
 [Analytical Solution C](Analytical-Solution-C)
         (Steady-State 2D Heat Transfer with Conduction)
+
+[Analytical Solution D](Analytical-Solution-D)
+        (Flow and heat transfer a porous structure with partial heating and evaporation on the upper surface)
