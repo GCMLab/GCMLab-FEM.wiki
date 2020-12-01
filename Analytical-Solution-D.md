@@ -1,0 +1,3 @@
+[[/Verification/images/Flow_and_heat_transfer_a_porous_structure_with_partial_heating_and_evaporation_on_the_upper_surface_1.png]] 
+[[/Verification/images/Flow_and_heat_transfer_a_porous_structure_with_partial_heating_and_evaporation_on_the_upper_surface_2.png]]
+[[/Verification/images/Flow_and_heat_transfer_a_porous_structure_with_partial_heating_and_evaporation_on_the_upper_surface_3.png]]
