@@ -19,9 +19,10 @@ The stress field is related to the elastic strains through the constitutive law,
 
 in which <img src="https://latex.codecogs.com/svg.latex?\fn_cm&space;\mathbf{D}" title="\mathbf{D}"/> is the 4<sup>th</sup> order linear elasticity tensor.
 
-Currently supported: 
+### Constitutive Law
+The program currently supports the following simplifications to the elasticity tensor: 
 * One-dimensional problems: 
-   > <img src="https://latex.codecogs.com/svg.latex?\fn_cm&space;\mathbf{D}=E" title="\mathbf{D}=E"/>
+   ><img src="https://latex.codecogs.com/svg.latex?\fn_cm&space;\mathbf{D}=E" title="\mathbf{D}=E"/>
    
    in which _E_ is the modulus of elasticity (Young's modulus). 
 
@@ -37,6 +38,13 @@ Currently supported:
    **Plane stress**
 
    ><img src="https://latex.codecogs.com/svg.latex?\fn_cm&space;\mathbf{D}&space;=&space;\dfrac{E}{1&space;-&space;\nu^2}\begin{bmatrix}&space;1&space;&&space;\nu&space;&&space;0\\&space;\nu&space;&&space;1&space;&&space;0\\&space;0&space;&&space;0&space;&&space;\dfrac{1-\nu}{2}&space;\end{bmatrix}" title="\mathbf{D} = \dfrac{E}{1 - \nu^2}\begin{bmatrix} 1 & \nu & 0\\ \nu & 1 & 0\\ 0 & 0 & \dfrac{1-\nu}{2} \end{bmatrix}" />
+
+### Boundary conditions
+
+The following boundary conditions can be applied to the domain: 
+* Prescribed displacements on sets of degrees of freedom (DOF)
+* Prescribed tractions on sets of degrees of freedom (DOF)
+* Prescribed tractions on node sets
 
 ## Elements supported
 
