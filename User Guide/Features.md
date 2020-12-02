@@ -48,11 +48,14 @@ The following boundary conditions can be applied to the domain:
 
 ## Elements supported
 
-* L2 
-* T3
-* T6
-* Q4
-* Q9
+The following element types are currently supported:
+
+**One-dimension**
+* L2: Linear element with two nodes
+
+**Two-dimensions**
+* Q4: Bilinear element with four nodes
+* Q9: Quadratic element with 9 nodes
 
 ## Pre-processing
 
