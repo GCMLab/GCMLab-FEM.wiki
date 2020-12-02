@@ -51,4 +51,6 @@
 
    * [Code Review Checklist](Code-Review-Checklist)
 
+   * [Adding Equations to the Wiki](Adding-Equations-to-the-Wiki)
+
 </details>
