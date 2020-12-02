@@ -6,6 +6,7 @@ Here's a brief run-down of how to get started using the program:
    * Copy the file MasterConfigFile.m, located in the 'Config Files' folder.
    * Paste the file into the 'Config Files' folder and rename it.
    * Modify the files according to the desired model.
+   * (Optional) For mesh import from GMSH, place the .msh file in the 'Config Files' folder.
 
 1. Modify the input in RunSim.m, located in the main folder
    * In Line 15, change the FileList variable to the name of the configuration file created in Step 2.
