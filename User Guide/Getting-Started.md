@@ -11,7 +11,7 @@ Here's a brief run-down of how to get started using the program:
 1. Modify the input in RunSim.m, located in the main folder
    * In Line 15, change the FileList variable to the name of the configuration file created in Step 2.
    * Change the desired directory for output of the VTK Files for post-processing. If running the code on a PC, change Line 21. Otherwise, change Line 23. 
-   * Optionally, modify the ***plot2vtk*** variable to enable(1)/disable(0) output of VTK files.
+   * Optionally, modify the _plot2vtk_ variable to enable(1)/disable(0) output of VTK files.
 
 1. Run the function RunSim.m
   
