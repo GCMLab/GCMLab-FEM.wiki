@@ -8,6 +8,9 @@
 
    * [Getting Started](Getting-Started)
    * [Features](Features)
+   * <details><summary><a href="Tutorials">Tutorials</a></summary>
+
+   </details
 
 </details>
 
