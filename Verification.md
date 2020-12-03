@@ -1,8 +1,8 @@
 Tests performed on this code are documented here.
 
-* [Patch Tests](##Patch-tests)
-* [Manufactured Solutions](##Manufactured-solutions)
-* [Analytical Solutions](##Analytical-solutions)
+* [Patch Tests](#Patch-tests)
+* [Manufactured Solutions](#Manufactured-solutions)
+* [Analytical Solutions](#Analytical-solutions)
 
 ## Patch Tests
 
