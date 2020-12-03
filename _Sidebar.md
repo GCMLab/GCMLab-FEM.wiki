@@ -23,8 +23,8 @@
 
    * <details><summary><strong>Manufactured Solutions</strong></summary>
 
-      *[Manufactured Solution Q4](Manufactured-Solution-Q4)
-      *[Manufactured Solution Q9](Manufactured-Solution-Q9)
+      * [Manufactured Solution Q4](Manufactured-Solution-Q4)
+      * [Manufactured Solution Q9](Manufactured-Solution-Q9)
 
       </details>
 
