@@ -19,6 +19,7 @@ To ensure that code is adequately reviewed by the team before merging into the d
 * Make suggestions on other useful test cases that can be run
 * Leave feedback on code-level documentation, comments, and commit messages
 * Refactoring: look for places where code repetition occurs and can be replaced with a function
+* Suggest places where a reference to a book/paper could be added to assist other developers in grasping concepts
 
 **Review Comments:** 
 * Concise, friendly, actionable comments
