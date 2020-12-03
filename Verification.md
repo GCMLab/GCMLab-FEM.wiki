@@ -10,6 +10,10 @@ Tests performed on this code are documented here.
 
 ## Manufactured Solutions
 
+[Manufactured Solution Q4](Manufactured-Solution-Q4)
+
+[Manufactured Solution Q9](Manufactured-Solution-Q9)
+
 ## Analytical Solutions
 
 Test cases to be solved in future versions of the program:
