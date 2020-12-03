@@ -1,7 +1,7 @@
 This patch test applies constant tensile stress to a domain. 
 
 # Geometry and Mesh
-[[/Verification/images/PatchTestADomain.png]] 
+[[/Verification/images/PatchTestADomain.jpg]] 
 
 Six Q4 elements used.
 
