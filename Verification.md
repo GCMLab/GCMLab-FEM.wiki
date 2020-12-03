@@ -12,6 +12,8 @@ Tests performed on this code are documented here.
 
 ## Analytical Solutions
 
+Test cases to be solved in future versions of the program:
+
 [Analytical Solution A](Analytical-Solution-A)
         (1D  steady convection/ diffusion equation)
 
