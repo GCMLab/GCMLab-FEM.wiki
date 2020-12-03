@@ -59,10 +59,12 @@ The following element types are currently supported:
 
 ## Pre-processing
 
-Mesh generator for structured mesh
+The program contains a built-in mesh generator for structured meshes.
+The mesh generator currently supports the creation of meshes from L2, Q4, and B8 elements.
 
-Import mesh from GMSH
+The program also supports the import of a mesh from GMSH. The imported mesh may consist of L2, L3, Q4, Q9, B8, or B27 elements.
+Only meshes of a single element type are currently supported. 
 
 ## Post-processing
 
-Export results to VTK file which can be read by Paraview
+Results are exported to VTK file which can be read in Paraview.
