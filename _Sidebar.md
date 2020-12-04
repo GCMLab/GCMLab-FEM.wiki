@@ -44,6 +44,7 @@
 
 <details><summary><strong><a href="Developer-Guide">Developer Guide</a></strong></summary>
 
+   * [Understanding branches](Branches)
    * [Function Header Comments](Function-Header-Comments)
    * [Creating Test Cases](Creating-Test-Cases)
    * [Code Review Checklist](Code-Review-Checklist)
