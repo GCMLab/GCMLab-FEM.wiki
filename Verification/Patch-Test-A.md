@@ -8,9 +8,9 @@ Nine Q4 elements used.
 # Material properties
 | Parameter | Symbol | Value |
 | --- | --- | --- |
-| Young's Modulus | E |2540 kPa |
-| Poisson's Ratio | t | 0.3   |
-| Applied Traction | \nu |3.495 kPa |
+| Young's Modulus | _E_ |2540 kPa |
+| Poisson's Ratio | _t_ | 0.3   |
+| Applied Traction | _nu_ |3.495 kPa |
 
 Plane stress conditions applied
 
@@ -20,12 +20,12 @@ N/A
 # Boundary conditions
 Displacement prescribed on all degrees of freedom based on nodal position (x, y).
 
-Horizontal displacement: (1 - \nu)* t / E * x
+Horizontal displacement: _(1 - nu)* t / E * x_
 
-Vertical displacement: (1 - \nu)* t / E * y
+Vertical displacement: _(1 - nu)* t / E * y_
 
 # Solution
-The displacements are prescribed so as to establish tensile stress $t$ in both directions of the domain. 
+The displacements are prescribed so as to establish tensile stress _t_ in both directions of the domain. 
 The total horizontal reaction force is 8.0385 N/m.
 The total vertical reaction force is 5.06775 N/m. 
 The stress components are in the x- and y-directions are 3.495 kPa and there is no shear stress.
