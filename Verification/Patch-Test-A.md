@@ -6,10 +6,11 @@ This patch test applies constant tensile stress to a domain.
 Six Q4 elements used.
 
 # Material properties
-| Parameter | Value |
-| --- | --- |
-| Young's Modulus | 1 kPa |
-| Poisson's ratio | 0.3   |
+| Parameter | Symbol | Value |
+| --- | --- | --- |
+| Young's Modulus | $E$ |2540 kPa |
+| Poisson's Ratio | $t$ | 0.3   |
+| Applied Traction | $\nu$ |3.495 kPa |
 
 Plane stress conditions applied
 
@@ -19,16 +20,16 @@ N/A
 # Boundary conditions
 Displacement prescribed on all degrees of freedom based on nodal position (x, y).
 
-Horizontal displacement: 0.002x
+Horizontal displacement: $(1 - \nu) \frac{t}{E} x$
 
-Vertical displacement: -0.0006y
+Vertical displacement: $(1 - \nu) \frac{t}{E} y$
 
 # Solution
-The displacements are prescribed so as to establish tensile stress (2 Pa) in the horizontal direction of the domain. 
-The total horizontal reaction force on the two vertical edges is 2 N on either edge. 
-There is no vertical reaction force component.
-The stress in the horizontal direction is 2 Pa and there is no stress in the vertical direction and no shear stress.
-Similarly, there is a strain of 0.002 m/m in the horizontal direction, a vertical strain of -0.0006 m/m, and no shear strain.
+The displacements are prescribed so as to establish tensile stress $t$ in both directions of the domain. 
+The total horizontal reaction force is 8.0385 N/m.
+The total vertical reaction force is 5.06775 N/m. 
+The stress components are $ \sigma_{xx} = \sigma_{yy} = 3.495$ kPa and $\sigma_{xy} = 0$.
+
 
 | Node | x (m)  | y (m)  | Force X (N) | Force Y (N) |
 | ---- | ------ | ------ | ----------- | ----------- |
