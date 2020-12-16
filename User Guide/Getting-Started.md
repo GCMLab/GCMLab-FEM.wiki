@@ -17,3 +17,5 @@ Here's a brief run-down of how to get started using the program:
 1. Run the function RunSim.m
   
 1. Open the VTK files in Paraview
+
+For examples, check the [tutorials](tutorials)!
