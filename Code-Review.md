@@ -1,3 +1,4 @@
+The code review process is an essential part of contributing tested and well-documented code to the development branch. It forms a part of the larger development workflow and is completed after a pull request is initiated on a feature branch.
 To ensure that code is adequately reviewed by the team before merging into the development branch, the following guidelines are prepared. 
 The guidelines include a checklist of items to review, a template for the code review comment, and a list of steps in the code review process.
 
