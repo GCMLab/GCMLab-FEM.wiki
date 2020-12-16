@@ -9,8 +9,8 @@ Nine Q4 elements used.
 | Parameter | Symbol | Value |
 | --- | --- | --- |
 | Young's Modulus | _E_ |2540 kPa |
-| Poisson's Ratio | _t_ | 0.3   |
-| Applied Traction | _nu_ |3.495 kPa |
+| Poisson's Ratio | _nu_ | 0.3   |
+| Applied Traction | _t_ |3.495 kPa |
 
 Plane stress conditions applied
 
