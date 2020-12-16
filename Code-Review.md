@@ -1,3 +1,5 @@
+## Checklist
+
 To ensure that code is adequately reviewed by the team before merging into the development branch, the following guidelines are prepared. 
 
 **Purpose**
@@ -27,6 +29,7 @@ To ensure that code is adequately reviewed by the team before merging into the d
 * Ask for clarification when something is unclear rather than assuming ignorance
 * Avoid absolution judgment, i.e. "This can never work", "The result is always wrong"
 
+## Template
 Below is a sample code review comment, with example comments in brackets. Feel free to copy/paste it and modify it for each specific review. 
 
 ```
@@ -49,5 +52,37 @@ Below is a sample code review comment, with example comments in brackets. Feel f
    * [Test case to review functionality of [TASK]]
 ```
 
-**Note for the developer:** 
-Respond to all reviewer's comments, even if it is just to acknowledge them with 'ok'.
+## Steps in the review process
+These are the steps to submit the code review:
+
+1. Copy the review template (provided above)
+
+2. Go to the _Files Changed_ tab in the pull request of interest. 
+Here you can see all the differences between the *develop* branch and the feature branch.
+
+>[[Developer Guide/images/files-changed.png]]
+
+3. Select the _Review Changes_ button. 
+Here you can paste the code review template and modify it in the comment box. 
+To finalize the review, select one of the three options: Comment, Approve, or Request changes. 
+
+_Comment_ signifies that comments to your questions are required from the developer before the feature is approved.
+
+_Request changes_ signifies that edits to the branch are required before the feature is approved. 
+
+_Approve_ signifies that the feature is ready to be merged into the *develop* branch.
+ 
+>[[Developer Guide/images/code-review.png]]
+
+4. The developer must respond to all reviewer's comments, even if it is just to acknowledge them with 'ok'. This is done in the _Conversation_ tab of the pull request. An easy way to do this is to click on the menu options (three dots) on the right-hand side of the reviewer's comment and select 'Quote Reply'. The comments can be added directly below each of the reviewer's comments.
+
+>[[Developer Guide/images/quote-reply.png]]
+
+5. If the reviewer selects _Comment_ or _Request changes_, the developer must make the requested changes or explain why the requested changes are not required. Once complete, request a re-review by selecting the button to the right of the reviewer's name in the _Conversation_ tab.
+
+>[[Developer Guide/images/re-review.png]]
+
+6. Once the reviewer approves the feature, the reviewer must merge the changes into the *develop* branch and delete the branch. This can be done in the _Conversation_ tab.
+
+>[[Developer Guide/images/merge.png]]
+
