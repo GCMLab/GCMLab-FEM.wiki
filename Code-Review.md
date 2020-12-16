@@ -68,7 +68,7 @@ The steps in the code review process are outlined below.
 1. Copy the review template (provided above)
 
 2. Go to the _Files Changed_ tab in the pull request of interest. 
-Here you can see all the differences between the *develop* branch and the feature branch.
+Here you can see all the differences between the **develop** branch and the feature branch.
 
 >[[Developer Guide/images/files-changed.png]]
 
@@ -80,7 +80,7 @@ _Comment_ signifies that comments to your questions are required from the develo
 
 _Request changes_ signifies that edits to the branch are required before the feature is approved. 
 
-_Approve_ signifies that the feature is ready to be merged into the *develop* branch.
+_Approve_ signifies that the feature is ready to be merged into the **develop** branch.
  
 >[[Developer Guide/images/code-review.png]]
 
@@ -92,7 +92,7 @@ _Approve_ signifies that the feature is ready to be merged into the *develop* br
 
 >[[Developer Guide/images/re-review.png]]
 
-6. Once the reviewer approves the feature, the reviewer must merge the changes into the *develop* branch and delete the branch. This can be done in the _Conversation_ tab.
+6. Once the reviewer approves the feature, the reviewer must merge the changes into the **develop** branch and delete the branch. This can be done in the _Conversation_ tab.
 
 >[[Developer Guide/images/merge.png]]
 
