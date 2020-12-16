@@ -14,7 +14,7 @@ Feature branches are created on an as-need basis by the developers. Any time a n
 4. The developer should frequently merge the **develop** branch into the feature branch to ensure the latest updates are incorporated into the code.
 5. Once the feature branch has been developed and tested, the developer can initiate a pull request.
 
-[[Developer Guide/images/new-pull-request.png]] 
+>[[Developer Guide/images/new-pull-request.png]] 
 
 6. A code review is required by at least one other developer. Details on the code review process can be found [here](Code-Review).
 7. Once approved, the feature branch is merged into the **develop** branch and forms a part of the main code.
