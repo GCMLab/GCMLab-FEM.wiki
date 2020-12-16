@@ -33,11 +33,6 @@
 
    * <details><summary><strong>Analytical Solutions</strong></summary>
 
-      * [Analytical Solution A](Analytical-Solution-A)
-      * [Analytical Solution B](Analytical-Solution-B)
-      * [Analytical Solution C](Analytical-Solution-C)
-      * [Analytical Solution D](Analytical-Solution-D)
-
       </details>
 
 </details>
