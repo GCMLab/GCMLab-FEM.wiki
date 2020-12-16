@@ -8,7 +8,7 @@
 
    * [Features](Features)
 
-   * <details><summary><a href="User Guide\Getting-Started">Getting Started</a></summary>
+   * <details><summary><a href="Getting-Started">Getting Started</a></summary>
 
       * [Cloning the repository](Cloning-the-repository)
 
