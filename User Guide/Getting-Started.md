@@ -1,6 +1,6 @@
 Here's a brief run-down of how to get started using the program:
 
-1. Clone the repository
+1. [Clone the repository](Cloning-the-repository)
 
 1. Create a new model
    * Copy the file MasterConfigFile.m, located in the 'Config Files' folder.
