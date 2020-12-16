@@ -1,6 +1,15 @@
-## Checklist
-
 To ensure that code is adequately reviewed by the team before merging into the development branch, the following guidelines are prepared. 
+The guidelines include a checklist of items to review, a template for the code review comment, and a list of steps in the code review process.
+
+[Checklist](#Checklist)
+
+[Template](#Template)
+
+[Steps in the review process](#Steps-in-the-review-process)
+
+## Checklist
+A list of items to check during a code review is provided below. 
+This is not an exhaustive list of items to check in a code review, but rather the minimum that is required.
 
 **Purpose**
 * Does the feature have a narrow, well-defined, self-contained scope? If it is not clear, then communicate with the developer to figure this out. If it is too large of a scope, communicate with the developer to split the feature into multiple reviews. 
@@ -53,7 +62,7 @@ Below is a sample code review comment, with example comments in brackets. Feel f
 ```
 
 ## Steps in the review process
-These are the steps to submit the code review:
+The steps in the code review process are outlined below. 
 
 1. Copy the review template (provided above)
 
