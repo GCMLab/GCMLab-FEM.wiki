@@ -6,16 +6,17 @@
 
 <details><summary><strong><a href="User-Guide">User Guide</a></strong></summary>
 
+   * [Features](Features)
+
    * <details><summary><a href="User Guide\Getting-Started">Getting Started</a></summary>
 
       * [Cloning the repository](Cloning-the-repository)
 
      </details>
 
-   * [Features](Features)
    * <details><summary><a href="Tutorials">Tutorials</a></summary>
 
-   </details
+     </details
 
 </details>
 
