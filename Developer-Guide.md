@@ -4,6 +4,6 @@
 
 [Creating Test Cases](Creating-test-cases)
 
-[Code Review Checklist](Code-Review-Checklist)
+[Code Review Process](Code-Review)
 
 [Adding Equations to the Wiki](Adding-equations-to-the-wiki)
