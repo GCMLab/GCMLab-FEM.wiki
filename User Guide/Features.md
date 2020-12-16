@@ -4,7 +4,7 @@ The finite element program currently solves for the static deformation of an ela
 
 The governing equation is the equilibrium equation:
 
-   ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nabla\cdot\boldsymbol\sigma(\mathbf{u})&plus;\mathbf{b}&space;=&space;\mathbf{0}" /> 
+   ><img src="https://latex.codecogs.com/svg.latex?\fn_cm&space;\nabla\cdot\boldsymbol\sigma(\mathbf{u})&plus;\mathbf{b}&space;=&space;\mathbf{0}"/> 
 
 in which <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma" /> 
 is the Cauchy stress tensor,
