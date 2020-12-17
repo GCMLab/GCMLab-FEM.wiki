@@ -21,11 +21,27 @@ Outline
 
 *Add problem schematic*
 
+Kirsch's solution for stresses around a hole for an infinite plate under uniaxial tension can be used to verify the solution. The full set of equations can be found [here](https://www.fracturemechanics.org/hole.html).
+Along the vertical axis of symmetry, the analytical solution for the horizontal stress is given as
+
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\sigma_{xx}\Big\rvert_{x=0}&space;=&space;\bar{t}&space;\left(1&space;&plus;&space;\dfrac{R^2}{2y^2}&space;&plus;&space;\dfrac{3R^4}{2y^4}&space;\right&space;),&space;\:&space;|y|&space;\geq&space;R"/>
+
 ## Mesh Generation
+
 The mesh is generated using GMSH software.
-Save mesh file as 'Config Files\PlateWithHole.msh'
+
+Open GMSH. 
+
+Create geometry. 
+
+Modify the geometry file. 
+
+Generate mesh. 
+
+Export mesh file as 'Config Files\PlateWithHole.msh'.
 
 ## Configuration File Setup
+
 A new configuration file is created for this problem.
 Make a copy of 'Config Files\MasterConfigFile.m' and save the file as 'Config Files\PlateWithHole.m'.
 Modify the function header so that it reads
@@ -58,24 +74,17 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
 
 Symmetry conditions on the left and bottom edges.
 
-Applied traction on the right edge.
-
 ```matlab
 %% Boundary Conditions
     % Dirichlet boundary conditions (essential)
-    % -----------------------------------------------------------------
-        % column vector of prescribed displacement dof  
         BC.fix_disp_dof = [Mesh.left_dofx; Mesh.bottom_dofy];
-
-        % prescribed displacement for each dof [u1; u2; ...] [m]
         BC.fix_disp_value = zeros(length(BC.fix_disp_dof),1);  
+```
+Applied traction on the right edge.
 
-    %% Neumann BC
-    % -----------------------------------------------------------------
-        % column vector of prescribed traction nodes 
+```matlab
+    % Neumann BC
         BC.traction_force_node = Mesh.right_nodes;  
-
-        % prescribed traction [t1x t1y;t2x t2y;...] [N]
         t = 10e3; % uniform tensile stress applied to right edge
         Fnode = t*max(Mesh.x(:,2))/(length(BC.traction_force_node) - 1);
         BC.traction_force_value = Fnode*[ones(size(BC.traction_force_node)), zeros(size(BC.traction_force_node))];
@@ -99,4 +108,27 @@ Applied traction on the right edge.
 
 ## Running the Simulation
 
+Modify RunSim.m
+
+```matlab
+%% Input
+    DirFolder = 'Config Files';
+    FileList = 'PlateWithHole';
+    VTKFolder ='C:\Users\USERNAME\Documents\Matlab Results\';    
+    plot2vtk = 1;
+    progress_on = 1;
+```
+
 ## Visualizing the Results
+
+Open Paraview. 
+
+Open File. 
+
+Show mesh.
+
+Check residuals in the domain. 
+
+Check the stresses in the domain (zone of high tensile stress).
+
+Show deformed mesh by warping mesh by the displacement vector.
