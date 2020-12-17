@@ -11,6 +11,7 @@ Feature branches are created on an as-need basis by the developers. Any time a n
 1. Any time a new contribution or modification is initiated for the code, a new feature branch is created. 
 2. The developer performs all code modifications in this feature branch. The changes should be related to a single purpose. For multiple unrelated modifications, multiple feature branches should be created. 
 3. The developer should create or select a test case that checks whether the implemented feature is working. The test case should be well-documented in the Wiki.
+4. The developer should update the Wiki with the latest feature. Where a full description is not provided, a reference should be given for the governing equations and/or implementation. 
 4. The developer should frequently merge the **develop** branch into the feature branch to ensure the latest updates are incorporated into the code.
 5. Once the feature branch has been developed and tested, the developer can initiate a pull request.
 
