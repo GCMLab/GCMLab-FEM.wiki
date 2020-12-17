@@ -10,11 +10,11 @@ This is also the way to contribute to the repository, as it allows the user to c
 1. Go to the main repository page on Github
 2. Select the master branch from the drop-down menu 
 
->[[images/select-master-branch.png]]
+    >[[/User Guide/images/select-master-branch.png]]
 
 3. Download the zip file containing the latest version of the program.
 
-[[User Guide/images/download-zip.png]]
+    >[[/User Guide/images/download-zip.png]]
 
 ## Clone the repository onto your local computer
 _The steps can also be performed using the command line, but this guide will cover cloning the repository using SublimeMerge._
@@ -22,12 +22,12 @@ _The steps can also be performed using the command line, but this guide will cov
 1. Go to the main repository page on Github
 2. Copy the link to the repository
 
-[[User Guide/images/copy-link.png]]
+    >[[/User Guide/images/copy-link.png]]
 
 3. In SublimeMerge, select File -> Clone repository
 
-[[User Guide/images/clone-repo.png]]
+    >[[/User Guide/images/clone-repo.png]]
 
 4. Paste the source URL, select a name for the repository, and select a directory for the repository to be stored.
 
-[[User Guide/images/clone-repo2.png]]
+    >[[/User Guide/images/clone-repo2.png]]
