@@ -76,11 +76,11 @@ Here you can see all the differences between the **develop** branch and the feat
 Here you can paste the code review template and modify it in the comment box. 
 To finalize the review, select one of the three options: Comment, Approve, or Request changes. 
 
-_Comment_ signifies that comments to your questions are required from the developer before the feature is approved.
+   _Comment_ signifies that comments to your questions are required from the developer before the feature is approved.
 
-_Request changes_ signifies that edits to the branch are required before the feature is approved. 
+   _Request changes_ signifies that edits to the branch are required before the feature is approved. 
 
-_Approve_ signifies that the feature is ready to be merged into the **develop** branch.
+   _Approve_ signifies that the feature is ready to be merged into the **develop** branch.
  
    >[[/Developer Guide/images/code-review.png]]
 
