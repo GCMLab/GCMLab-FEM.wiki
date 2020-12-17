@@ -10,7 +10,7 @@ This is also the way to contribute to the repository, as it allows the user to c
 1. Go to the main repository page on Github
 2. Select the master branch from the drop-down menu 
 
-[[User Guide/images/select-master-branch.png]]
+>[[images/select-master-branch.png]]
 
 3. Download the zip file containing the latest version of the program.
 
