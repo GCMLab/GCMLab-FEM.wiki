@@ -56,4 +56,12 @@ The program also supports the import of a mesh from GMSH. The imported mesh may 
 
 ## Post-processing
 
+**Stress recovery**
+
+* Stresses/Strains at element center
+* Nodal averaging
+* L2 projection
+
+**Visualization**
+
 Results are exported to the VTK file which can be read in Paraview.
