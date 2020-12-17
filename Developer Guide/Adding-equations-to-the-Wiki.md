@@ -10,5 +10,5 @@ Markdown in Github wikis do not support LaTeX. To insert an equation, use the [o
 The online editor provides various formats to embed the equation into the Wiki. Select the URL link, as it is the most verbose and simple to modify directly from Markdown, if needed.
 Copy the generated code and paste it into the Wiki page where you would like the place the equation. Use the following Markdown for all equations: 
 
-`<img src="URL" />`
+`<img src="URL"/>`
 
