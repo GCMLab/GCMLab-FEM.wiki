@@ -146,3 +146,7 @@ Check the stresses in the domain (zone of high tensile stress).
 Show deformed mesh by warping mesh by the displacement vector.
 
 [^ Back To Top](#Outline)
+
+## References
+
+https://www.openfoam.com/documentation/tutorial-guide/tutorialse9.php
