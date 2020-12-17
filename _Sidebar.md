@@ -6,7 +6,11 @@
 
 <details><summary><strong><a href="User-Guide">User Guide</a></strong></summary>
 
-   * [Features](Features)
+   * <details><summary><a href="Features">Features</a></summary>
+
+      * [Governing equations](Governing-equations)
+
+     </details
 
    * <details><summary><a href="Getting-Started">Getting Started</a></summary>
 
