@@ -56,9 +56,9 @@ The program also supports the import of a mesh from GMSH. The imported mesh may 
 
 ## Post-processing
 
-**Stress recovery**
+**Stress/Strain recovery**
 
-* Stresses/Strains at element center
+* Element center
 * Nodal averaging
 * L2 projection
 
