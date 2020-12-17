@@ -17,18 +17,18 @@ The output type and size should be specified.
 
 The usage for optional input may also be defined on a separate line. 
 
-    >[[/Developer Guide/images/function-header1.png]]
+>[[/Developer Guide/images/function-header1.png]]
 
 All parameters that are input to the function must be specified, along with their data type and size. 
 Oftentimes, structure arrays containing multiple fields are passed to a function. 
 The specific fields used in the function should be documented in the header comments. 
 
-    >[[/Developer Guide/images/function-header2.png]]
+>[[/Developer Guide/images/function-header2.png]]
 
 In many cases, it is also beneficial to add references that can be referred to throughout the function. 
 
-    >[[/Developer Guide/images/function-header3.png]]
+>[[/Developer Guide/images/function-header3.png]]
 
 The documentation can be obtained at any time using the **help** function in Matlab. 
 
-    >[[/Developer Guide/images/function-header4.png]]
+>[[/Developer Guide/images/function-header4.png]]
