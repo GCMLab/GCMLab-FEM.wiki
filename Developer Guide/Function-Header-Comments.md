@@ -1,4 +1,5 @@
 Function header comments should describe: 
+
 1. What the function does
 2. What parameters are required
 3. What values the function returns

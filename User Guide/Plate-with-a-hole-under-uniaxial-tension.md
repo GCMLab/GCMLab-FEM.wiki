@@ -81,6 +81,7 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
     nsd = 2;
     Mesh = BuildMesh_GMSH(meshFileName, nsd, config_dir, progress_on);            
 ```
+
 [^ Back To Top](#Outline)
 
 ### Material Properties
@@ -92,6 +93,7 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
     Material.t = @(x) 1;
     Material.nu = @(x) 0.3;
 ```
+
 [^ Back To Top](#Outline)
 
 ### Boundary Conditions
@@ -104,6 +106,7 @@ Symmetry conditions on the left and bottom edges.
         BC.fix_disp_dof = [Mesh.left_dofx; Mesh.bottom_dofy];
         BC.fix_disp_value = zeros(length(BC.fix_disp_dof),1);  
 ```
+
 Applied traction on the right edge.
 
 ```matlab
@@ -120,6 +123,7 @@ Applied traction on the right edge.
         BC.traction_force_value(toprightnode,1) = BC.traction_force_value(toprightnode,1)/2;
         BC.traction_force_value(botrightnode,1) = BC.traction_force_value(botrightnode,1)/2;
 ```
+
 [^ Back To Top](#Outline)
 
 ### Computation Controls

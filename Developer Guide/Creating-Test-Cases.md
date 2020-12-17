@@ -5,10 +5,12 @@ Here's a guide on how to create new test cases. There are three main steps to th
 3. Document the test case and solution
 
 # Create a configuration file
+
 * Create a configuration file in Test Files folder
 * Run the test case and ensure expected results
 
 # Adding to test case to the automation
+
 _MORE DETAILS TO COME_
 
 # Document the test case and solution
@@ -22,6 +24,7 @@ _MORE DETAILS TO COME_
     * _Solution_: Document the solution and the measures that are checked for accuracy.
 
 Sample wiki code:
+
 ```
 # Geometry and Mesh
 [[/Verification/images/PatchTestDomain.png]] 

@@ -7,7 +7,9 @@ The code downloaded to the local computer is in no way linked to the remote repo
 This is also the way to contribute to the repository, as it allows the user to commit changes and push them to the remote repository on Github.
 
 ## Download the current version of the program
+
 1. Go to the main repository page on Github
+
 2. Select the master branch from the drop-down menu 
 
     >[[/User Guide/images/select-master-branch.png]]
@@ -17,9 +19,11 @@ This is also the way to contribute to the repository, as it allows the user to c
     >[[/User Guide/images/download-zip.png]]
 
 ## Clone the repository onto your local computer
+
 _The steps can also be performed using the command line, but this guide will cover cloning the repository using SublimeMerge._
 
 1. Go to the main repository page on Github
+
 2. Copy the link to the repository
 
     >[[/User Guide/images/copy-link.png]]
