@@ -9,8 +9,6 @@ Here's a guide on how to create new test cases. There are three main steps to th
 * Run the test case and ensure expected results
 
 # Adding to test case to the automation
-* Add test case to master list, Test_List.txt
-
 _MORE DETAILS TO COME_
 
 # Document the test case and solution
