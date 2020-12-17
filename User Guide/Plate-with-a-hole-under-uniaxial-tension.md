@@ -1,5 +1,7 @@
 ## Outline
 
+This tutorial describes how to pre-process, run, and post-process the simulation of a square plate with a circular hole under uniaxial stress. 
+
 * [Pre-requisites](#Pre-requisites)
 * [Problem Statement](#Problem-Statement)
 * [Mesh Generation](#Mesh-Generation)
@@ -19,12 +21,23 @@
 
 ## Problem Statement
 
+The solid deformation of a square plate is simulated in this tutorial. 
+The plate has side lengths of 4m, and contains a circular hole in its center of radius _R_ = 0.5m. 
+
+[[/User Guide/images/plate-w-hole-schematic.svg]]
+
 *Add problem schematic*
+
+*Add symmetry description*
 
 Kirsch's solution for stresses around a hole for an infinite plate under uniaxial tension can be used to verify the solution. The full set of equations can be found [here](https://www.fracturemechanics.org/hole.html).
 Along the vertical axis of symmetry, the analytical solution for the horizontal stress is given as
 
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\sigma_{xx}\Big\rvert_{x=0}&space;=&space;\bar{t}&space;\left(1&space;&plus;&space;\dfrac{R^2}{2y^2}&space;&plus;&space;\dfrac{3R^4}{2y^4}&space;\right&space;),&space;\:&space;|y|&space;\geq&space;R"/>
+
+The analytical solution for the vertical stress along the vertical axis of symmetry is
+
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\sigma_{yy}\Big\rvert_{x=0}&space;=&space;\bar{t}&space;\left(\dfrac{3R^2}{2y^2}&space;&plus;&space;\dfrac{3R^4}{2y^4}&space;\right&space;),&space;\:&space;|y|&space;\geq&space;R"/>
 
 [^ Back To Top](#Outline)
 
