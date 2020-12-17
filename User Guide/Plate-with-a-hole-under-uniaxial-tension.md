@@ -22,13 +22,12 @@ This tutorial describes how to pre-process, run, and post-process the simulation
 ## Problem Statement
 
 The solid deformation of a square plate is simulated in this tutorial. 
-The plate has side lengths of 4m, and contains a circular hole in its center of radius _R_ = 0.5m. 
+The plate has side lengths of 4 m, and contains a circular hole in its center of radius _R_ = 0.5 m. This problem has two symmetry planes along the horizontal and vertical axis. As such, only a quarter of the domain is used in the simulation, shown by the shaded area in the figure below.
 
 [[/User Guide/images/plate-w-hole-schematic.svg]]
 
-*Add problem schematic*
-
-*Add symmetry description*
+A two-dimensional approximation is used for this problem, which is valid since the load is applied along the plane of the plate. 
+Plane stress conditions are assumed since the thickness of the plate is assumed to be much smaller than the other plate dimensions.
 
 Kirsch's solution for stresses around a hole for an infinite plate under uniaxial tension can be used to verify the solution. The full set of equations can be found [here](https://www.fracturemechanics.org/hole.html).
 Along the vertical axis of symmetry, the analytical solution for the horizontal stress is given as
@@ -39,11 +38,13 @@ The analytical solution for the vertical stress along the vertical axis of symme
 
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\sigma_{yy}\Big\rvert_{x=0}&space;=&space;\bar{t}&space;\left(\dfrac{3R^2}{2y^2}&space;&plus;&space;\dfrac{3R^4}{2y^4}&space;\right&space;),&space;\:&space;|y|&space;\geq&space;R"/>
 
+The simulation results will be compared with this analytical solution. 
+
 [^ Back To Top](#Outline)
 
 ## Mesh Generation
 
-The mesh is generated using GMSH software.
+The mesh is generated using the GMSH software. 
 
 Open GMSH. 
 
@@ -66,6 +67,7 @@ Modify the function header so that it reads
 ```matlab
 function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
 ```
+
 [^ Back To Top](#Outline)
 
 ### Mesh Properties
