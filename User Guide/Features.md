@@ -64,4 +64,4 @@ The program also supports the import of a mesh from GMSH. The imported mesh may 
 
 **Visualization**
 
-Results are exported to the VTK file which can be read in Paraview.
+* Results are exported to the VTK file which can be read in Paraview.
