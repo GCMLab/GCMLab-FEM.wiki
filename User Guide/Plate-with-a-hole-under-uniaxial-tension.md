@@ -21,8 +21,6 @@
 
 *Add problem schematic*
 
-*Discuss symmetry*
-
 Kirsch's solution for stresses around a hole for an infinite plate under uniaxial tension can be used to verify the solution. The full set of equations can be found [here](https://www.fracturemechanics.org/hole.html).
 Along the vertical axis of symmetry, the analytical solution for the horizontal stress is given as
 

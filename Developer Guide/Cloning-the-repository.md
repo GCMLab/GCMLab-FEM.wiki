@@ -1,9 +1,7 @@
-There are two main ways to start using the program: (1) [download the current version of the program](#download-the-current-version-of-the-program) or (2) [clone the repository](#clone-the-repository-onto-your-local-computer). 
-
-(1) A download of the current version of the program allows the user to run simulations with the features that are currently available. 
+There are two main ways to start using the program: [download the current version of the program](#download-the-current-version-of-the-program) or [clone the repository](#clone-the-repository-onto-your-local-computer). 
+A download of the current version of the program allows the user to run simulations with the features that are currently available. 
 The code downloaded to the local computer is in no way linked to the remote repository.
-
-(2) Cloning the repository onto a local computer copies the content of the repository, including all versions of every file and folder for the project. The benefit of cloning the repository is that it provides access to all the branches and allows the user to pull updates from the remote repository as they become available. 
+Cloning the repository onto a local computer copies the content of the repository, including all versions of every file and folder for the project. The benefit of cloning the repository is that it provides access to all the branches and allows the user to pull updates from the remote repository as they become available. 
 This is also the way to contribute to the repository, as it allows the user to commit changes and push them to the remote repository on Github.
 
 ## Download the current version of the program
