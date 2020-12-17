@@ -16,7 +16,7 @@
 
    * <details><summary><a href="Tutorials">Tutorials</a></summary>
 
-      * [Plate with hole](Plate-with-hole-under-uniaxial-tension)
+      * [Plate with hole](Plate-with-hole-a-under-uniaxial-tension)
      </details
 
 </details>
