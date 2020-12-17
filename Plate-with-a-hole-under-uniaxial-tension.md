@@ -1,4 +1,4 @@
-Outline
+## Outline
 
 * [Pre-requisites](#Pre-requisites)
 * [Problem Statement](#Problem-Statement)
@@ -26,6 +26,8 @@ Along the vertical axis of symmetry, the analytical solution for the horizontal 
 
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\sigma_{xx}\Big\rvert_{x=0}&space;=&space;\bar{t}&space;\left(1&space;&plus;&space;\dfrac{R^2}{2y^2}&space;&plus;&space;\dfrac{3R^4}{2y^4}&space;\right&space;),&space;\:&space;|y|&space;\geq&space;R"/>
 
+[^ Back To Top](#Outline)
+
 ## Mesh Generation
 
 The mesh is generated using GMSH software.
@@ -40,6 +42,8 @@ Generate mesh.
 
 Export mesh file as 'Config Files\PlateWithHole.msh'.
 
+[^ Back To Top](#Outline)
+
 ## Configuration File Setup
 
 A new configuration file is created for this problem.
@@ -49,6 +53,7 @@ Modify the function header so that it reads
 ```matlab
 function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
 ```
+[^ Back To Top](#Outline)
 
 ### Mesh Properties
 
@@ -59,6 +64,7 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
     nsd = 2;
     Mesh = BuildMesh_GMSH(meshFileName, nsd, config_dir, progress_on);            
 ```
+[^ Back To Top](#Outline)
 
 ### Material Properties
 
@@ -69,6 +75,7 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
     Material.t = @(x) 1;
     Material.nu = @(x) 0.3;
 ```
+[^ Back To Top](#Outline)
 
 ### Boundary Conditions
 
@@ -96,6 +103,7 @@ Applied traction on the right edge.
         BC.traction_force_value(toprightnode,1) = BC.traction_force_value(toprightnode,1)/2;
         BC.traction_force_value(botrightnode,1) = BC.traction_force_value(botrightnode,1)/2;
 ```
+[^ Back To Top](#Outline)
 
 ### Computation Controls
 
@@ -105,6 +113,8 @@ Applied traction on the right edge.
     Control.stress_calc = 'L2projection';
     Control.LinearSolver = 'LinearSolver1'; 
 ```
+
+[^ Back To Top](#Outline)
 
 ## Running the Simulation
 
@@ -119,6 +129,8 @@ Modify RunSim.m
     progress_on = 1;
 ```
 
+[^ Back To Top](#Outline)
+
 ## Visualizing the Results
 
 Open Paraview. 
@@ -132,3 +144,5 @@ Check residuals in the domain.
 Check the stresses in the domain (zone of high tensile stress).
 
 Show deformed mesh by warping mesh by the displacement vector.
+
+[^ Back To Top](#Outline)
