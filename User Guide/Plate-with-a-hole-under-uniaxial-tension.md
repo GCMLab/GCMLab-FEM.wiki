@@ -17,8 +17,8 @@ This tutorial describes how to pre-process, run, and post-process the simulation
 
 ## Pre-requisites
 * Installed Matlab with an active license
-* Installed GMSH
-* Installed Paraview
+* Installed GMSH (Download [here](https://gmsh.info/#Download))
+* Installed Paraview (Download [here](https://www.paraview.org/download/))
 * Downloaded GCMLab-FEM on the local machine
 
 ## Problem Statement
@@ -80,7 +80,7 @@ __Define the geometry points__
 
 *  Click **q** on your keypad to finish adding points.
 
-[[/User Guide/images/GMSH-points.png]]
+    [[/User Guide/images/GMSH-points.png]]
 
 Tip: 
 _You can manually edit the point coordinates by selecting **Geometry > Edit script** and modifying the text file that contains the geometry information. Once the edits have been made, save the text file, close it, and select **Geometry > Reload** script_
@@ -115,7 +115,7 @@ __Delete construction point__
 * Select Point 1 (0, 0, 0)
 * Click **e** to end selection and click **q** to finish adding curves
 
-[[/User Guide/images/GMSH-boundary.png]]
+    [[/User Guide/images/GMSH-boundary.png]]
 
 __Define the domain surface__
 
@@ -136,7 +136,9 @@ __Generate mesh__
 
 * Select **Mesh > 2D** to create the mesh
 
-[[/User Guide/images/GMSH-mesh.png]]
+    _Note that the element type is triangular by default_
+
+    [[/User Guide/images/GMSH-mesh.png]]
 
 __Export mesh file__
 
@@ -287,8 +289,26 @@ Once the simulation is complete, a VTK file containing the results will be expor
 
 * Open Paraview
 * In the top navigation, select **File > Open**
+* Select the VTK file from the directory: C:\Users\USERNAME\Documents\Matlab Results\Config Files\PlateWithHole\PlateWithHole.vtk
+* Select **Ok** to load the file
 
-Show mesh.
+Paraview has various toolbars. The Pipeline Browser, Properties, and Information toolbars are displayed by default on the left-hand side of the application screen.
+The Pipeline Browser shows the VTK file that has been opened. 
+In the Properties toolbar, select **Apply** to load the data into Paraview.
+
+[[/User Guide/images/Paraview-apply.png]]
+
+The different data fields can be selected from the Active Variables toolbox. Change the variable to Sxx to view the horizontal stress contours. 
+
+[[/User Guide/images/Paraview-variables.png]]
+
+[[/User Guide/images/Paraview-sxx.png]]
+
+The mesh can be viewed by changing the domain representation to _Surface with Edges_ in the Representation toolbox.
+
+[[/User Guide/images/Paraview-representation.png]]
+
+[[/User Guide/images/Paraview-mesh.png]]
 
 Check residuals in the domain. 
 
