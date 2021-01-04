@@ -54,10 +54,10 @@ The mesh is generated using the GMSH software.
 * Save the new geometry file in your desired directory
 * Select the OpenCascade geometry kernel
 
-    Tips: 
+Tips: 
 
-    - _Hold the left mouse button and drag to change the orientation of the axes_
-    - _Hold the right mouse button and drag to pan_
+* _Hold the left mouse button and drag to change the orientation of the axes_
+* _Hold the right mouse button and drag to pan_
 
 ### Create geometry
 
@@ -68,7 +68,7 @@ __Define the geometry points__
 * Open up the menu items under **Geometry > Elementary entities > Add**
 * Select **Point** 
 * Using the popup menu, set the X, Y, and Z axes as 0, 0, and 0, respectively. Set the prescribed mesh size at point to 0.5. Click **Add** to add the first point.
-* Repeat the process to for the following list of points:
+* Repeat the process for the following list of points:
 
     | X | Y | Z |
     |---|---|---|
@@ -80,8 +80,10 @@ __Define the geometry points__
 
 *  Click **q** on your keypad to finish adding points.
 
-    Tip: 
-    _You can manually edit the point coordinates by selecting Geometry > Edit Script and modifying the text file that contains the geometry information. Once the edits have been made, save the text file, close it, and select Geometry > Reload script_
+[[/User Guide/images/GMSH-points.png]]
+
+Tip: 
+_You can manually edit the point coordinates by selecting Geometry > Edit Script and modifying the text file that contains the geometry information. Once the edits have been made, save the text file, close it, and select Geometry > Reload script_
 
 __Define the geometry boundary__ 
 
@@ -113,6 +115,8 @@ __Delete construction point__
 * Select Point 1 (0, 0, 0)
 * Click **e** to end selection and click **q** to finish adding curves
 
+[[/User Guide/images/GMSH-boundary.png]]
+
 __Define the domain surface__
 
 * Select **Geometry > Elementary entities > Add > Plane surface**
@@ -131,6 +135,8 @@ __Define the number of elements along the boundary of the domain__
 __Generate mesh__
 
 * Select **Mesh > 2D** to create the mesh
+
+[[/User Guide/images/GMSH-mesh.png]]
 
 __Export mesh file__
 
