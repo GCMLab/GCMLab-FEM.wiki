@@ -50,8 +50,8 @@ The mesh is generated using the GMSH software.
 
 ### Open GMSH
 
-* Under the top navigation, go to File > New
-* Save the new geometry file in your desired directory
+* Under the top navigation, go to **File > New**
+* Save the new geometry file as 'Config Files/PlateWithHole.geo'
 * Select the OpenCascade geometry kernel
 
 Tips: 
@@ -83,7 +83,7 @@ __Define the geometry points__
 [[/User Guide/images/GMSH-points.png]]
 
 Tip: 
-_You can manually edit the point coordinates by selecting Geometry > Edit Script and modifying the text file that contains the geometry information. Once the edits have been made, save the text file, close it, and select Geometry > Reload script_
+_You can manually edit the point coordinates by selecting **Geometry > Edit script** and modifying the text file that contains the geometry information. Once the edits have been made, save the text file, close it, and select **Geometry > Reload** script_
 
 __Define the geometry boundary__ 
 
@@ -221,7 +221,7 @@ The code to specify the Dirichlet boundary conditions is:
 
 Next, tractions are applied to the right edge of the domain to represent the uniaxial tensile load of 10 kPa on the plate. 
 Again, we take advantage of the pre-defined set `Mesh.right_nodes` to specify the nodes on the right edge along which the traction load is applied.
-The code for defining the force is given below:
+The code for defining the forces on the right edge is given below:
 
 ```matlab
     % Neumann BC
@@ -240,8 +240,8 @@ The code for defining the force is given below:
         cornernodes = [toprightnode, botrightnode];
 
         BC.traction_force_node = Mesh.right_nodes;
-        BC.traction_force_value = [Fnode*ones(size(Mesh.right_dofx)), 
-                                    zeros(size(BC.traction_force_node))];
+        BC.traction_force_value = [Fnode*ones(size(Mesh.right_nodes)),... 
+                                    zeros(size(Mesh.right_nodes))];
         BC.traction_force_value(cornernodes,1) = Fnode/2;
 ```
 
@@ -277,13 +277,16 @@ Define the directory where the output will be stored in the `VTKFolder` variable
     progress_on = 1;
 ```
 
+Run the function RunSim.m to run the simulation. 
+
 [^ Back To Top](#Outline)
 
 ## Visualizing the Results
 
-Open Paraview. 
+Once the simulation is complete, a VTK file containing the results will be exported to the directory defined in the variable `VTKFolder` in RunSim.m.
 
-Open File. 
+* Open Paraview
+* In the top navigation, select **File > Open**
 
 Show mesh.
 
