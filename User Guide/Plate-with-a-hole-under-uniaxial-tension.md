@@ -152,9 +152,10 @@ __Export mesh file__
 
 ## Configuration File Setup
 
-A new configuration file is created for this problem.
-Make a copy of 'Config Files\MasterConfigFile.m' and save the file as 'Config Files\PlateWithHole.m'.
-Modify the function header so that it reads
+A new configuration file is created to define this problem.
+
+* Make a copy of 'Config Files\MasterConfigFile.m' and save the file as 'Config Files\PlateWithHole.m'.
+* Modify the function header so that it reads
 
 ```matlab
 function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
@@ -164,6 +165,9 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
 
 ### Mesh Properties
 
+The mesh is contained in the `Mesh` structure in the program. 
+Define the mesh properties as specified below: 
+
 ```matlab
 %% Mesh Properties
     MeshType = 'GMSH';        
@@ -172,9 +176,23 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
     Mesh = BuildMesh_GMSH(meshFileName, nsd, config_dir, progress_on);            
 ```
 
+This tells the program that the mesh is imported from the GMSH mesh file PlateWithHole.msh and that the simulation has two dimensions. 
+The program thenruns the mesh generation algorithm *BuildMesh_GMSH* which stores the generated mesh in the `Mesh` structure.
+
 [^ Back To Top](#Outline)
 
 ### Material Properties
+
+The physical properties are stored in the `Material` structure.
+For this problem, we set the mechanical properties of steel given in the table below: 
+
+| Property | Units | Keyword | Value | 
+| --- | --- | --- | --- | 
+| Young's modulus | Pa | E | 2 x 10\sup(11) | 
+| Poisson's ratio | - | nu | 0.3 | 
+
+The plate is assumed to follow plane stress conditions and the plate has a unit thickness. 
+The code used to define the material properties in the config file is: 
 
 ```matlab
 %% Material Properties
@@ -188,7 +206,11 @@ function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
 
 ### Boundary Conditions
 
-Symmetry conditions on the left and bottom edges.
+Boundary conditions are stored in the `BC` structure.
+
+First, symmetry conditions are applied to the left and bottom edges by setting the horizontal displacements on the left edge and the vertical displacements on the bottom edge to zero. 
+The *BuildMesh_GMSH* function has already defined some DOF sets that we can use to set up the boundary conditions. `Mesh.left_dofx` is a vector containing the horizontal degrees of freedom on the left edge of the domain. Similarly, `Mesh.bottom_dofy` is a vector containing the vertical degrees of freedom on the bottom edge of the domain. 
+The code to specify the Dirichlet boundary conditions is: 
 
 ```matlab
 %% Boundary Conditions
@@ -197,31 +219,43 @@ Symmetry conditions on the left and bottom edges.
         BC.fix_disp_value = zeros(length(BC.fix_disp_dof),1);  
 ```
 
-Applied traction on the right edge.
+Next, tractions are applied to the right edge of the domain to represent the uniaxial tensile load of 10 kPa on the plate. 
+Again, we take advantage of the pre-defined set `Mesh.right_nodes` to specify the nodes on the right edge along which the traction load is applied.
+The code for defining the force is given below:
 
 ```matlab
     % Neumann BC
-        BC.traction_force_node = Mesh.right_nodes;  
-        t = 10e3; % uniform tensile stress applied to right edge
-        Fnode = t*max(Mesh.x(:,2))/(length(BC.traction_force_node) - 1);
-        BC.traction_force_value = Fnode*[ones(size(BC.traction_force_node)), zeros(size(BC.traction_force_node))];
+        % uniform tensile stress applied to right edge
+        t = 10e3;                               
+        % length of right edge
+        H = max(Mesh.x(:,2));                   
+        % number of tributary lengths along the edge
+        num_h = length(Mesh.right_nodes) - 1;   
+        % load applied to each node 
+        Fnode = t*H/num_h;
         
         % find the nodes in the top right and bottom right corners
-        toprightnode = find(Mesh.x(BC.traction_force_node,2) == max(Mesh.x(:,2)));
-        botrightnode = find(Mesh.x(BC.traction_force_node,2) == min(Mesh.x(:,2)));
-        
-        BC.traction_force_value(toprightnode,1) = BC.traction_force_value(toprightnode,1)/2;
-        BC.traction_force_value(botrightnode,1) = BC.traction_force_value(botrightnode,1)/2;
+        toprightnode = find(Mesh.x(Mesh.right_nodes,2) == max(Mesh.x(:,2)));
+        botrightnode = find(Mesh.x(Mesh.right_nodes,2) == min(Mesh.x(:,2)));
+        cornernodes = [toprightnode, botrightnode];
+
+        BC.traction_force_node = Mesh.right_nodes;
+        BC.traction_force_value = [Fnode*ones(size(Mesh.right_dofx)), 
+                                    zeros(size(BC.traction_force_node))];
+        BC.traction_force_value(cornernodes,1) = Fnode/2;
 ```
 
 [^ Back To Top](#Outline)
 
 ### Computation Controls
 
+Other controls used for the simulation are set in the `Control` structure.
+The controls defined include the number of quadratures used in the integration, the stress recovery method used, and the linear solver type used. The code for the controls is given below:
+
 ```matlab
 %% Computation controls
-    Control.qo = 2;
-    Control.stress_calc = 'L2projection';
+    Control.qo = 2;                         % number of quadrature points
+    Control.stress_calc = 'L2projection';   % stress recovery method
     Control.LinearSolver = 'LinearSolver1'; 
 ```
 
@@ -241,6 +275,8 @@ Modify RunSim.m
 ```
 
 [^ Back To Top](#Outline)
+
+## Running the Simulation
 
 ## Visualizing the Results
 
