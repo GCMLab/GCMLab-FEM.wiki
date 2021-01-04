@@ -48,15 +48,99 @@ The simulation results will be compared with this analytical solution.
 
 The mesh is generated using the GMSH software. 
 
-Open GMSH. 
+### Open GMSH
 
-Create geometry. 
+* Under the top navigation, go to File > New
+* Save the new geometry file in your desired directory
+* Select the OpenCascade geometry kernel
 
-Modify the geometry file. 
+    Tips: 
 
-Generate mesh. 
+    - _Hold the left mouse button and drag to change the orientation of the axes_
+    - _Hold the right mouse button and drag to pan_
 
-Export mesh file as 'Config Files\PlateWithHole.msh'.
+### Create geometry
+
+The navigation menu on the left contains commands for editing the geometry, mesh, and solver. We will first work with the geometry commands to generate the model geometry. 
+
+__Define the geometry points__
+
+* Open up the menu items under **Geometry > Elementary entities > Add**
+* Select **Point** 
+* Using the popup menu, set the X, Y, and Z axes as 0, 0, and 0, respectively. Set the prescribed mesh size at point to 0.5. Click **Add** to add the first point.
+* Repeat the process to for the following list of points:
+
+    | X | Y | Z |
+    |---|---|---|
+    | 0.5 | 0 | 0 |
+    | 2 | 0 | 0 |
+    | 2 | 2 | 0 |
+    | 0 | 2 | 0 |
+    | 0 | 0.5 | 0 |
+
+*  Click **q** on your keypad to finish adding points.
+
+    Tip: 
+    _You can manually edit the point coordinates by selecting Geometry > Edit Script and modifying the text file that contains the geometry information. Once the edits have been made, save the text file, close it, and select Geometry > Reload script_
+
+__Define the geometry boundary__ 
+
+* Select **Geometry > Elementary entities > Add > Circle arc** to create the boundary around the center of the domain
+* Select the start point as Point 2 (0.5, 0, 0) with your mouse
+* Select the center point as Point 1 (0, 0, 0) with your mouse
+* Select the end point as Point 6 (0, 0.5, 0) with your mouse
+* Click **q** on your keyboard to finish
+
+    Tip: 
+    _The ESC key turns the mouse selection ON and OFF. Ensure it is ON to be able to select the points with your mouse._
+
+* Select **Geometry > Elementary entities > Add > Line** to create the remaining boundaries around the domain
+* Select the start point as Point 2 (0.5, 0, 0) with your mouse
+* Select the end point as Point 3 (2, 0, 0) with your mouse
+* Repeat the two steps above with the following start and end points:
+
+    | Start | End | 
+    | --- | --- |
+    | Point 3 (2, 0, 0) | Point 4 (2, 2, 0) |
+    |Point 4 (2, 2, 0) | Point 5 (0, 2, 0)|
+    |Point 5 (0, 2, 0) | Point 6 (0, 0.5, 0)|
+
+* Click **q** to finish adding lines
+
+__Delete construction point__
+
+* Select **Geometry > Elementary entities > Delete**
+* Select Point 1 (0, 0, 0)
+* Click **e** to end selection and click **q** to finish adding curves
+
+__Define the domain surface__
+
+* Select **Geometry > Elementary entities > Add > Plane surface**
+* Select the boundary of the domain
+* Click **e** to end selection and click **q** to finish adding curves
+
+### Generate mesh. 
+
+__Define the number of elements along the boundary of the domain__
+
+* Select **Mesh > Define > Transfinite > Curve**
+* Set the Number of Points to 20, and leave the default Type and Parameter
+* Select all boundary edges of the domain with your mouse
+* Click **e** to end selection and click **q** to finish adding curves
+
+__Generate mesh__
+
+* Select **Mesh > 2D** to create the mesh
+
+__Export mesh file__
+
+* In the top navigation, select **File > Export**
+* Save the file as 'Config Files\PlateWithHole.msh'
+* Select the type 'Mesh - Gmsh MSH (*.msh)'
+* Click **Save**
+* Select the 'Version 2 ASCII' format
+* Leave all check boxes unticked
+* Click **Ok** to export mesh
 
 [^ Back To Top](#Outline)
 
