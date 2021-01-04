@@ -188,7 +188,7 @@ For this problem, we set the mechanical properties of steel given in the table b
 
 | Property | Units | Keyword | Value | 
 | --- | --- | --- | --- | 
-| Young's modulus | Pa | E | 2 x 10\sup(11) | 
+| Young's modulus | Pa | E | 2 x 10<sup>11</sup> | 
 | Poisson's ratio | - | nu | 0.3 | 
 
 The plate is assumed to follow plane stress conditions and the plate has a unit thickness. 
@@ -197,9 +197,9 @@ The code used to define the material properties in the config file is:
 ```matlab
 %% Material Properties
     Material.E = @(x) 2e11;   
+    Material.nu = @(x) 0.3;
     Material.Dtype = 'PlaneStress'; 
     Material.t = @(x) 1;
-    Material.nu = @(x) 0.3;
 ```
 
 [^ Back To Top](#Outline)
@@ -263,7 +263,10 @@ The controls defined include the number of quadratures used in the integration, 
 
 ## Running the Simulation
 
-Modify RunSim.m
+To run the simulation, first modify RunSim.m. 
+The `DirFolder` variable should be set to the directory in which the configuration file is stored. 
+The `FileList` variable should be set to the name of the configuration file.
+Define the directory where the output will be stored in the `VTKFolder` variable and turn on output of VTK files and progress indicators by setting `plot2vtk` and `progress_on` variables to 1.
 
 ```matlab
 %% Input
@@ -275,8 +278,6 @@ Modify RunSim.m
 ```
 
 [^ Back To Top](#Outline)
-
-## Running the Simulation
 
 ## Visualizing the Results
 
