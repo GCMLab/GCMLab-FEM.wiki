@@ -287,6 +287,7 @@ Run the function RunSim.m to run the simulation.
 
 Once the simulation is complete, a VTK file containing the results will be exported to the directory defined in the variable `VTKFolder` in RunSim.m.
 
+### Loading the Results
 * Open Paraview
 * In the top navigation, select **File > Open**
 * Select the VTK file from the directory: C:\Users\USERNAME\Documents\Matlab Results\Config Files\PlateWithHole\PlateWithHole.vtk
@@ -298,23 +299,40 @@ In the Properties toolbar, select **Apply** to load the data into Paraview.
 
 [[/User Guide/images/Paraview-apply.png]]
 
-The different data fields can be selected from the Active Variables toolbox. Change the variable to Sxx to view the horizontal stress contours. 
+### Contours
+
+The different data fields can be selected from the Active Variables toolbox. Change the variable to **Sxx** to view the horizontal stress contours on the domain. 
 
 [[/User Guide/images/Paraview-variables.png]]
 
 [[/User Guide/images/Paraview-sxx.png]]
 
 The mesh can be viewed by changing the domain representation to _Surface with Edges_ in the Representation toolbox.
+The results show the mesh on the initial undeformed configuration.
 
 [[/User Guide/images/Paraview-representation.png]]
 
 [[/User Guide/images/Paraview-mesh.png]]
 
-Check residuals in the domain. 
+Explore different contour variables and representation views to get acquainted with these settings.
 
-Check the stresses in the domain (zone of high tensile stress).
+### Deformed configuration
+
+
+[[/User Guide/images/Paraview-wireframe-toolbar.png]]
+[[/User Guide/images/Paraview-wireframe.png]]
+
+**Filters > Common > Warp By Vector**
+
+* In the Properties toolbox, under the _Properties_ header, select the Vector **U** and a Scale Factor of 1e6.
+* Select **Apply**
+* Change the contour variable to **U** to view the displacement contours
+
+[[/User Guide/images/Paraview-u.png]]
 
 Show deformed mesh by warping mesh by the displacement vector.
+
+
 
 [^ Back To Top](#Outline)
 
