@@ -301,13 +301,13 @@ In the Properties toolbar, select **Apply** to load the data into Paraview.
 
 ### Contours
 
-The different data fields can be selected from the Active Variables toolbox. Change the variable to **Sxx** to view the horizontal stress contours on the domain. 
+The different data fields can be selected from the Active Variables toolbar located near the top of the application. Change the variable to **Sxx** to view the horizontal stress contours on the domain. 
 
 [[/User Guide/images/Paraview-variables.png]]
 
 [[/User Guide/images/Paraview-sxx.png]]
 
-The mesh can be viewed by changing the domain representation to _Surface with Edges_ in the Representation toolbox.
+The mesh can be viewed by changing the domain representation to _Surface with Edges_ in the Representation toolbar. This toolbar is located next to the Active Variables toolbar by default.
 The results show the mesh on the initial undeformed configuration.
 
 [[/User Guide/images/Paraview-representation.png]]
@@ -315,24 +315,25 @@ The results show the mesh on the initial undeformed configuration.
 [[/User Guide/images/Paraview-mesh.png]]
 
 Explore different contour variables and representation views to get acquainted with these settings.
+Note that vector fields can display the different components or the magnitude separately.
 
 ### Deformed configuration
 
+* In the representation toolbar, set the view to _Wireframe_
+* In the Active Variables toolbar, set the contour variable to _Solid Color_ to remove the contour
 
 [[/User Guide/images/Paraview-wireframe-toolbar.png]]
 [[/User Guide/images/Paraview-wireframe.png]]
 
-**Filters > Common > Warp By Vector**
-
+* In the top navigation, select **Filters > Common > Warp By Vector**. This tool can also be found in the Common toolbar with the icon 
+[[/User Guide/images/Paraview-warpbyvector.png]]
+This tool will create a new object, or Pipeline, that is visible in the Pipeline browser. This new object is by default called WarpByVector1
 * In the Properties toolbox, under the _Properties_ header, select the Vector **U** and a Scale Factor of 1e6.
-* Select **Apply**
-* Change the contour variable to **U** to view the displacement contours
+* Select **Apply** to load the object
+* Change the contour variable to **U** in the Active Variables toolbar to view the displacement contours
+* In the Pipeline Browser, you will notice that the WarpByVector1 object is visible (open eye) and the initial object PlateWithHole.vtk is not visible (closed eye). Click on the eye next to the PlateWithHole.vtk object to make it visible. Now both objects should be rendered, showing the deformed and underformed states like the image below:
 
 [[/User Guide/images/Paraview-u.png]]
-
-Show deformed mesh by warping mesh by the displacement vector.
-
-
 
 [^ Back To Top](#Outline)
 
