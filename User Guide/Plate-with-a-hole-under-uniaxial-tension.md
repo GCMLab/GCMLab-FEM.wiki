@@ -325,15 +325,15 @@ Note that vector fields can display the different components or the magnitude se
 [[/User Guide/images/Paraview-wireframe-toolbar.png]]
 [[/User Guide/images/Paraview-wireframe.png]]
 
-* In the top navigation, select **Filters > Common > Warp By Vector**. This tool can also be found in the Common toolbar with the icon 
-[[/User Guide/images/Paraview-warpbyvector.png]]
+* In the top navigation, select **Filters > Common > Warp By Vector**. This tool can also be found in the Common toolbar with the icon:
+[[/User Guide/images/Paraview-warpbyvector.png]].
 This tool will create a new object, or Pipeline, that is visible in the Pipeline browser. This new object is by default called WarpByVector1
 * In the Properties toolbox, under the _Properties_ header, select the Vector **U** and a Scale Factor of 1e6.
 * Select **Apply** to load the object
 * Change the contour variable to **U** in the Active Variables toolbar to view the displacement contours
 * In the Pipeline Browser, you will notice that the WarpByVector1 object is visible (open eye) and the initial object PlateWithHole.vtk is not visible (closed eye). Click on the eye next to the PlateWithHole.vtk object to make it visible. Now both objects should be rendered, showing the deformed and underformed states like the image below:
 
-[[/User Guide/images/Paraview-u.png]]
+[[/User Guide/images/Paraview-U.png]]
 
 [^ Back To Top](#Outline)
 
