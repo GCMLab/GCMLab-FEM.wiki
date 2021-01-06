@@ -327,7 +327,7 @@ Note that vector fields can display the different components or the magnitude se
 
 * In the top navigation, select **Filters > Common > Warp By Vector**. This tool can also be found in the Common toolbar with the icon:
 [[/User Guide/images/Paraview-warpbyvector.png]].
-This tool will create a new object, or Pipeline, that is visible in the Pipeline browser. This new object is by default called WarpByVector1
+This tool will create a new object, or Pipeline, that is visible in the Pipeline browser. The new object is by default called WarpByVector1
 * In the Properties toolbox, under the _Properties_ header, select the Vector **U** and a Scale Factor of 1e6.
 * Select **Apply** to load the object
 * Change the contour variable to **U** in the Active Variables toolbar to view the displacement contours
@@ -336,6 +336,46 @@ This tool will create a new object, or Pipeline, that is visible in the Pipeline
 [[/User Guide/images/Paraview-U.png]]
 
 [^ Back To Top](#Outline)
+
+### Verifying analytical results
+
+**Calculate the analytical stress at each mesh point**
+
+* In the top navigation, select **Filters > Common > Calculator**. This tool can also be found in the Common toolbar with the icon: [[/User Guide/images/Paraview-calculator.png]]. This tool will create a new object, called Calculator1, visible in the Pipeline Browser.
+* In the Properties toolbox, under the _Properties_ header, change the Results Array Name to **Sxx_analytical**
+* Add the following calculation in the calculation box: 
+    `10e3*(1+0.5^2/2/coordsY^2 + 3*0.5^3/2/coordsY^4)`
+    [[/User Guide/images/Paraview-sxxcalc.png]]    
+* Select **Apply**. The Calculator1 object will now have the same fields as the PlateWithHole.vtk object in addition to the field **Sxx_analytical**
+* With the Calculator1 object highlighted, select the Calculator tool again to add another object (Calculator2). The Result Array Name for the new field is **Syy_analytical** and the calculation is: 
+    `10e3*(3*0.5^2/2/coordsY^2 + 3*0.5^3/2/coordsY^4)`
+* Select **Apply** 
+
+**Plot the analytical and numerical solutions**
+
+* With the Calculator2 object highlighted in the Pipeline Browser, select **Filters > Data Analysis > Plot Over Line** from the top navigation. This will create a new object called PlotOverLine1 in the Pipeline Browser
+* In the Properties toolbar, under the _Properties_ header, select the following points for the line: 
+    | Point | X | Y | Z |
+    | --- | --- | --- | --- |
+    | Point1 | 0 | 0.5 | 0 | 
+    | Point2 | 0 | 2 | 0 | 
+* Select **Apply** in the Properties toolbar to load the new object. Since the object is a line plot, it will automatically create a new View tab
+* In the Properties toolbar, under the _Display_ header, toggle the checkbox for _Use Index For XAxis_ so that it is unchecked. Then select Points_Y from the drop-down menu for _X Array Name_. 
+* The _Series Parameters_ header contains a table of all possible fields to display in the vertical axis of the plot. Deselect all variables to reset the plot and select only the following variables: Sxx and Sxx_analytical.
+* Explore the options under the _View_ header in the Properties toolbar to modify the plot labels
+    Tip: _Selecting the gear icon in the Properties toolbar toggles the advanced settings_
+    [[/User Guide/images/Paraview-advanced.png]]
+* To export the plot, select **File > Export Scene...** from the top navigation. This tool will allow you to export the plot in a variety of formats, including PDF, EPF, and SVG. A sample plot is shown below:
+
+    [[/User Guide/images/Paraview-plot.png]]
+
+* Repeat the same steps to plot Syy and Syy_analytical
+
+## Exercises
+
+1. Increase the mesh resolution
+2. Introduce mesh grading
+3. Change the plate size
 
 ## References
 
