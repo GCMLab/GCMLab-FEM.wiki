@@ -5,6 +5,9 @@ This tutorial describes how to pre-process, run, and post-process the simulation
 * [Pre-requisites](#Pre-requisites)
 * [Problem Statement](#Problem-Statement)
 * [Mesh Generation](#Mesh-Generation)
+    - [Open GMSH](#Open-GMSH)
+    - [Create Geometry](#Create-geometry)
+    - [Create Mesh](#Create-mesh)
 * [Configuration File Setup](#Configuration-File-Setup)
    * [Mesh Properties](#Mesh-Properties)
    * [Material Properties](#Material-Properties)
@@ -12,6 +15,10 @@ This tutorial describes how to pre-process, run, and post-process the simulation
    * [Computation Control](#Computation-Control)
 * [Running the Simulation](#Running-the-Simulation)
 * [Visualizing the Results](#Visualizing-the-Results)
+    - [Loading the Results](#Loading-the-Results)
+    - [Contours](#Contours)
+    - [Deformed Configuration](#Deformed-Configuration)
+    - [Verification](#Verification)
 
 ## Pre-requisites
 * Installed Matlab with an active license
