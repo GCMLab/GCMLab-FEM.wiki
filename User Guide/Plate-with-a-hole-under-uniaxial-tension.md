@@ -19,6 +19,8 @@ This tutorial describes how to pre-process, run, and post-process the simulation
 * Installed Paraview (Download [here](https://www.paraview.org/download/))
 * Downloaded GCMLab-FEM on the local machine
 
+[^ Back To Top](#Outline)
+
 ## Problem Statement
 
 The solid deformation of a square plate is simulated in this tutorial. 
@@ -45,6 +47,11 @@ The simulation results will be compared with this analytical solution.
 ## Mesh Generation
 
 The mesh is generated using the GMSH software. 
+The following steps are outlined below: 
+
+* [Open GMSH](#Open-GMSH)
+* [Create Geometry](#Create-geometry)
+* [Create Mesh](#Create-mesh)
 
 ### Open GMSH
 
@@ -56,6 +63,8 @@ Tips:
 
 * _Hold the left mouse button and drag to change the orientation of the axes_
 * _Hold the right mouse button and drag to pan_
+
+[^ Back To Top](#Mesh-Generation)
 
 ### Create geometry
 
@@ -121,7 +130,9 @@ __Define the domain surface__
 * Select the boundary of the domain
 * Click **e** to end selection and click **q** to finish adding curves
 
-### Generate mesh. 
+[^ Back To Top](#Mesh-Generation)
+
+### Generate mesh
 
 __Define the number of elements along the boundary of the domain__
 
@@ -161,6 +172,13 @@ A new configuration file is created to define this problem.
 function [Mesh, Material, BC, Control] = PlateWithHole(config_dir, progress_on)
 ```
 
+The remainder of the Configuration file consists of: 
+
+* [Mesh Properties](#Mesh-Properties)
+* [Material Properties](#Material-Properties)
+* [Boundary Conditions](#Boundary-Conditions)
+* [Computation Controls](#Computation-Controls)
+
 [^ Back To Top](#Outline)
 
 ### Mesh Properties
@@ -179,7 +197,7 @@ Define the mesh properties as specified below:
 This tells the program that the mesh is imported from the GMSH mesh file PlateWithHole.msh and that the simulation has two dimensions. 
 The program thenruns the mesh generation algorithm *BuildMesh_GMSH* which stores the generated mesh in the `Mesh` structure.
 
-[^ Back To Top](#Outline)
+[^ Back To Top](#Configuration-File-Setup)
 
 ### Material Properties
 
@@ -202,7 +220,7 @@ The code used to define the material properties in the config file is:
     Material.t = @(x) 1;
 ```
 
-[^ Back To Top](#Outline)
+[^ Back To Top](#Configuration-File-Setup)
 
 ### Boundary Conditions
 
@@ -245,7 +263,7 @@ The code for defining the forces on the right edge is given below:
         BC.traction_force_value(cornernodes,1) = Fnode/2;
 ```
 
-[^ Back To Top](#Outline)
+[^ Back To Top](#Configuration-File-Setup)
 
 ### Computation Controls
 
@@ -284,6 +302,14 @@ Run the function RunSim.m to run the simulation.
 ## Visualizing the Results
 
 Once the simulation is complete, a VTK file containing the results will be exported to the directory defined in the variable `VTKFolder` in RunSim.m.
+The tutorial will guide you through the following steps: 
+
+* [Loading the Results](#Loading-the-Results)
+* [Contours](#Contours)
+* [Deformed Configuration](#Deformed-Configuration)
+* [Verification](#Verification)
+
+[^ Back To Top](#Outline)
 
 ### Loading the Results
 * Open Paraview
@@ -296,6 +322,8 @@ The Pipeline Browser shows the VTK file that has been opened.
 In the Properties toolbar, select **Apply** to load the data into Paraview.
 
 [[/User Guide/images/Paraview-apply.png]]
+
+[^ Back To Top](#Visualizing-the-Results)
 
 ### Contours
 
@@ -315,6 +343,8 @@ The results show the mesh on the initial undeformed configuration.
 Explore different contour variables and representation views to get acquainted with these settings.
 Note that vector fields can display the different components or the magnitude separately.
 
+[^ Back To Top](#Visualizing-the-Results)
+
 ### Deformed configuration
 
 * In the representation toolbar, set the view to _Wireframe_
@@ -333,9 +363,9 @@ This tool will create a new object, or Pipeline, that is visible in the Pipeline
 
 [[/User Guide/images/Paraview-U.png]]
 
-[^ Back To Top](#Outline)
+[^ Back To Top](#Visualizing-the-Results)
 
-### Verifying analytical results
+### Verification
 
 **Calculate the analytical stress at each mesh point**
 
@@ -368,6 +398,8 @@ This tool will create a new object, or Pipeline, that is visible in the Pipeline
     [[/User Guide/images/Paraview-plot.png]]
 
 * Repeat the same steps to plot Syy and Syy_analytical
+
+[^ Back To Top](#Outline)
 
 ## Exercises
 
