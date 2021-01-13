@@ -11,7 +11,7 @@ Here's a guide on how to create new test cases. There are three main steps to th
 
 # Adding to test case to the automation
 
-_MORE DETAILS TO COME_
+[Adding new automated tests](https://github.com/GCMLab/GCMLab-FEM/wiki/Adding-New-Automated-Tests)
 
 # Document the test case and solution
 
