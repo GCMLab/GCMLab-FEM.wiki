@@ -6,7 +6,7 @@ https://www.openfoam.com/documentation/tutorial-guide/tutorialse9.php
 An infinitely large thin plate with a circular hole is subject to uniform tension on both sides. 
 
 # Geometry
-
+[[/Verification/images/PlateWithHole.png]] 
 # Solution
 The normal stress along the vertical line of symmetry is given by
 
