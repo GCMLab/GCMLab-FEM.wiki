@@ -20,6 +20,9 @@ Tests performed on this code are documented here.
 
 ## Analytical Solutions
 
+[Plate with hole under tension](Analytical-Solution---Plate-with-hole-under-tension)
+
+
 Test cases to be solved in future versions of the program:
 
 [Analytical Solution A](Analytical-Solution-A)
