@@ -1,12 +1,24 @@
 This test case is taken from the OpenFOAM stress analysis tutorial:
 https://www.openfoam.com/documentation/tutorial-guide/tutorialse9.php
-
-
-# Problem Statement
-An infinitely large thin plate with a circular hole is subject to uniform tension on both sides. 
-
 # Geometry
 [[/Verification/images/PlateWithHole.png]] 
+
+# Material properties
+| Parameter | Value |
+| --- | --- |
+| Young's Modulus | 200 GPa | 
+| Poisson's ratio | 0.3   |
+
+Plane stress conditions applied
+
+Symmetry conditions are applied so that only the top right quadrant is modeled.
+
+# Applied loads
+A uniform traction of 10 kPa is applied to the right edge.
+
+# Boundary conditions
+Symmetry conditions are applied to the right and bottom edges.
+
 # Solution
 The normal stress along the vertical line of symmetry is given by
 
