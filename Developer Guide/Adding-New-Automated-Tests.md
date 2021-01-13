@@ -30,19 +30,19 @@ To add a new test, use the template run file, _RunTest_Template.m_.
 1. Save the template with a descriptive name.
    * e.g. RunPatchTestT6.m
 2. Fill out the header with a short description of what the test runs
-   * Template:
-   * Example:
+   * Template:[[/Developer Guide/images/header_template.PNG]] 
+   * Example:[[/Developer Guide/images/header_example.PNG]] 
 3. Update the output test name
-   * Template:
-   * Example:
+   * Template:[[/Developer Guide/images/testname_template.PNG]] 
+   * Example:[[/Developer Guide/images/testname_example.PNG]] 
 4. Direct the run file to the appropriate config files and run the analysis.
-   * Template:
-   * Example:
+   * Template:[[/Developer Guide/images/run_template.PNG]] 
+   * Example:[[/Developer Guide/images/run_example.PNG]] 
 5. Direct the run file to the appropriate check file, and set a check criterion.
-   * Template:
-   * Example:
+   * Template:[[/Developer Guide/images/check_template.PNG]] 
+   * Example:[[/Developer Guide/images/check_example.PNG]] 
 6. Update RunTests.m to run the test. Provide a descriptive test name, and a brief description of the pass condition.
    * _Tests can be re-ordered in this file to group similar tests together!_
-   * Template:
-   * Example:
+   * Template:[[/Developer Guide/images/runtest_template.PNG]] 
+   * Example:[[/Developer Guide/images/runtest_example.PNG]] 
 7. Create a Wiki page with details of the geometry, loads, material properties, and the solution against which the finite element results are checked.
