@@ -1,4 +1,4 @@
-Automated testing can be run using the _RunTests.m _script in the main file directory. When adding a new feature to the code, the implementation of that new feature should be accompanied by a new test which checks that new feature.
+Automated testing can be run using the _RunTests.m_ script in the main file directory. When adding a new feature to the code, the implementation of that new feature should be accompanied by a new test which checks that new feature.
 
 # Organization
 
