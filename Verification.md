@@ -22,6 +22,7 @@ Tests performed on this code are documented here.
 
 [Plate with hole under tension](Analytical-Solution---Plate-with-hole-under-tension)
 
+[Bernoulli Cantilever Beam](Bernoulli-Cantilever-Beam)
 
 Test cases to be solved in future versions of the program:
 
