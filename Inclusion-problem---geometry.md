@@ -2,12 +2,12 @@
 
 
 # Material properties
-| Parameter | Value |
-| --- | --- |
-| Young's Modulus | 200 GPa | 
-| Poisson's ratio | 0.3   |
+| Parameter | Material 1 | Material 2 |
+| --- | --- | --- |
+| Young's Modulus | 1 | 10 | 
+| Poisson's ratio | 0.25   | 0.3   |
 
-Plane stress conditions applied
+Plane strain conditions applied
 
 Symmetry conditions are applied so that only the top right quadrant is modeled.
 
