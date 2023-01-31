@@ -1,5 +1,5 @@
 # Geometry
-[[/Verification/images/PlateWithHole.png]] 
+[[/Verification/images/PlateWithHol.png]] 
 
 # Material properties
 | Parameter | Value |
