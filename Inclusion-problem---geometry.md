@@ -1,2 +1,2 @@
 
-![Inclusion problem](https://user-images.githubusercontent.com/71441835/215908072-b5bfdec6-164c-4909-8ad6-2923b9f9c042.jpg){width=10 height=10}
+![Inclusion problem](https://user-images.githubusercontent.com/71441835/215908072-b5bfdec6-164c-4909-8ad6-2923b9f9c042.jpg){width=1 height=1}
