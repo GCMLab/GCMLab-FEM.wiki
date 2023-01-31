@@ -7,9 +7,11 @@
 | Young's Modulus | 1 | 10 | 
 | Poisson's ratio | 0.25   | 0.3   |
 
-Plane strain conditions applied
+The body is composed of two different materials.
 
-Symmetry conditions are applied so that only the top right quadrant is modeled.
+Plane strain condition is applied.
+
+Symmetry conditions are applied so that only one quarter is modeled.
 
 # Applied loads
 A uniform traction of 10 kPa is applied to the right edge.
