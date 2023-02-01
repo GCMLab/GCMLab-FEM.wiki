@@ -32,8 +32,8 @@ The FEM model is solved by a fine mesh. Then, FEM solution (![](https://latex.co
 
 As you can see, there is a good agreement between FEM result and analytical one.
 
-| Parameter | Material 1 | Material 2 |
-| --- | --- | --- |
+| <img src="https://user-images.githubusercontent.com/71441835/215916970-9d14f2f8-16e7-4ef7-a133-16bab500240c.png" width="200" height="200"> | Material 1 |
+| --- | --- |
 
 <img src="https://user-images.githubusercontent.com/71441835/215916970-9d14f2f8-16e7-4ef7-a133-16bab500240c.png" width="200" height="200">
 
