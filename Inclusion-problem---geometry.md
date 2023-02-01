@@ -29,6 +29,6 @@ The problem can be solved analytically uder plane strain conditions leading the 
 
 where
 
-
+![](https://latex.codecogs.com/gif.latex?%5Calpha%20%3D%5Cfrac%7B%5Cleft%20%28%20%5Clambda%20_%7B1%7D&plus;%5Cmu%20_%7B1%7D&plus;%5Cmu%20_%7B2%7D%20%5Cright%20%29b%5E%7B2%7D%7D%7B%5Cleft%20%28%5Cmu%20_%7B2%7D&plus;%5Clambda%20_%7B2%7D%20%5Cright%20%29a%5E%7B2%7D&plus;%5Cleft%20%28%5Cmu%20_%7B1%7D&plus;%5Clambda%20_%7B1%7D%20%5Cright%20%29%28b%5E%7B2%7D-a%5E%7B2%7D%29&plus;%5Cmu%20_%7B2%7Db%5E%7B2%7D%7D)
 
 [1] Sukumar, Natarajan, David L. Chopp, Nicolas Moës, and Ted Belytschko. "Modeling holes and inclusions by level sets in the extended finite-element method." Computer methods in applied mechanics and engineering 190, no. 46-47 (2001): 6183-6200.
