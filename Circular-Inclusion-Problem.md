@@ -32,10 +32,8 @@ The FEM model is solved by a fine mesh. Then, FEM solution (![](https://latex.co
 
 As you can see, there is a good agreement between FEM result and analytical one.
 
-| <img src="https://user-images.githubusercontent.com/71441835/215916970-9d14f2f8-16e7-4ef7-a133-16bab500240c.png" width="200" height="200"> | Material 1 |
+| <img src="https://user-images.githubusercontent.com/71441835/215916970-9d14f2f8-16e7-4ef7-a133-16bab500240c.png" width="200" height="200"> | <img src="https://user-images.githubusercontent.com/71441835/216068100-09bf0ccb-3d17-41f4-8d22-15dce82c72f1.png" width="200" height="200"> |
 | --- | --- |
-
-<img src="https://user-images.githubusercontent.com/71441835/215916970-9d14f2f8-16e7-4ef7-a133-16bab500240c.png" width="200" height="200">
 
 Note: In current version of FEM code, we have replaced this fine mesh with the coarse one. In the below figure, the corase mesh is depicted.
 
