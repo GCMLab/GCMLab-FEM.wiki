@@ -32,6 +32,8 @@ The FEM model is solved by a fine mesh. Then, FEM solution (![](https://latex.co
 
 As you can see, there is a good agreement between FEM result and analytical one.
 
+| Parameter | Material 1 | Material 2 |
+| --- | --- | --- |
 | Young's Modulus | 1 | 10 | 
 | Poisson's ratio | 0.25   | 0.3   |
 
