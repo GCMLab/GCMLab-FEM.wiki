@@ -3,8 +3,6 @@
 # Material properties
 | Parameter | Material 1 | Material 2 |
 | --- | --- | --- |
-| Young's Modulus | 1 | 10 | 
-| Poisson's ratio | 0.25   | 0.3   |
 
 The body is composed of two different materials.
 
