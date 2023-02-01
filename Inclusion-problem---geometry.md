@@ -11,13 +11,12 @@ The body is composed of two different materials.
 
 Plane strain condition is applied.
 
-Symmetry conditions are applied so that only one quarter is modeled.
 
 # Applied loads
-A uniform traction of 10 kPa is applied to the right edge.
+A radial uniform displacement of 15 is applied to the outer boundary of the circular plate.
 
 # Boundary conditions
-Symmetry conditions are applied to the right and bottom edges.
+Symmetry conditions are applied so that only one quarter is modeled.
 
 # Solution
 The normal stress along the vertical line of symmetry is given by
