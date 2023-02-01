@@ -23,6 +23,7 @@ The problem can be solved analytically uder plane strain conditions leading the 
 ![](https://latex.codecogs.com/gif.latex?%5Cvarepsilon%20_%7Brr%7D%5Cleft%20%28%20r%20%5Cright%20%29%3D%5Cleft%5C%7B%5Cbegin%7Bmatrix%7D%20%5Cleft%20%28%201-%5Cfrac%7Bb%5E%7B2%7D%7D%7Ba%5E%7B2%7D%7D%20%5Cright%20%29%5Calpha%20&plus;%5Cfrac%7Bb%5E%7B2%7D%7D%7Ba%5E%7B2%7D%7D%20%26%200%5Cleq%20r%5Cleq%20a%5C%5C%20%5Cleft%20%28%201&plus;%5Cfrac%7Bb%5E%7B2%7D%7D%7Br%5E%7B2%7D%7D%20%5Cright%20%29%5Calpha%20-%5Cfrac%7Bb%5E%7B2%7D%7D%7Br%5E%7B2%7D%7D%26%20a%5Cleq%20r%5Cleq%20b%20%5Cend%7Bmatrix%7D%5Cright.)
 
 ![](https://latex.codecogs.com/gif.latex?%5Cvarepsilon%20_%7B%5Ctheta%20%5Ctheta%7D%5Cleft%20%28%20r%20%5Cright%20%29%3D%5Cleft%5C%7B%5Cbegin%7Bmatrix%7D%20%5Cleft%20%28%201-%5Cfrac%7Bb%5E%7B2%7D%7D%7Ba%5E%7B2%7D%7D%20%5Cright%20%29%5Calpha%20&plus;%5Cfrac%7Bb%5E%7B2%7D%7D%7Ba%5E%7B2%7D%7D%20%26%200%5Cleq%20r%5Cleq%20a%5C%5C%20%5Cleft%20%28%201-%5Cfrac%7Bb%5E%7B2%7D%7D%7Br%5E%7B2%7D%7D%20%5Cright%20%29%5Calpha%20&plus;%5Cfrac%7Bb%5E%7B2%7D%7D%7Br%5E%7B2%7D%7D%26%20a%5Cleq%20r%5Cleq%20b%20%5Cend%7Bmatrix%7D%5Cright.)
+
 where
 
 ![](https://latex.codecogs.com/gif.latex?%5Calpha%20%3D%5Cfrac%7B%5Cleft%20%28%20%5Clambda%20_%7B1%7D&plus;%5Cmu%20_%7B1%7D&plus;%5Cmu%20_%7B2%7D%20%5Cright%20%29b%5E%7B2%7D%7D%7B%5Cleft%20%28%5Cmu%20_%7B2%7D&plus;%5Clambda%20_%7B2%7D%20%5Cright%20%29a%5E%7B2%7D&plus;%5Cleft%20%28%5Cmu%20_%7B1%7D&plus;%5Clambda%20_%7B1%7D%20%5Cright%20%29%28b%5E%7B2%7D-a%5E%7B2%7D%29&plus;%5Cmu%20_%7B2%7Db%5E%7B2%7D%7D)
