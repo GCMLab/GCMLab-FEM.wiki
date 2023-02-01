@@ -35,6 +35,8 @@ As you can see, there is a good agreement between FEM result and analytical one.
 | <img src="https://user-images.githubusercontent.com/71441835/215916970-9d14f2f8-16e7-4ef7-a133-16bab500240c.png" width="350" height="350"> | <img src="https://user-images.githubusercontent.com/71441835/216068100-09bf0ccb-3d17-41f4-8d22-15dce82c72f1.png" width="420" height="350"> |
 | --- | --- |
 
-Note: In current version of FEM code, we have replaced this fine mesh with the coarse one. In the below figure, the corase mesh is depicted.
+Note: In current version of FEM code, we have replaced this fine mesh with the coarse one. In the below figure, the coarse mesh is depicted.
+
+<img src="https://user-images.githubusercontent.com/71441835/216069648-675fda52-9fba-413d-b6f3-117a0e9667bd.png" width="350" height="350">
 
 [1] Sukumar, Natarajan, David L. Chopp, Nicolas Moës, and Ted Belytschko. "Modeling holes and inclusions by level sets in the extended finite-element method." Computer methods in applied mechanics and engineering 190, no. 46-47 (2001): 6183-6200.
