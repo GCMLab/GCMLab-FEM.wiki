@@ -1,7 +1,7 @@
 Please read the following sections for the details of the 2D profile problem. 
 
 # Geometry and Mesh
-The mesh can be found in the Test Files folder under the name "FineMesh.msh". This problem uses 142,886 T6 elements (284,118 nodes).
+The mesh can be found in the Test Files folder under the name "FineMesh.msh". The problem uses 142,886 T6 elements (284,118 nodes).
 [[/Verification/images/2DProfilerFigure.jpg]] 
 
 # Material Properties
