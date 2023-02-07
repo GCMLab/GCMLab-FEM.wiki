@@ -2,7 +2,7 @@ Please read the following sections for the details of the 2D profile problem.
 
 # Geometry and Mesh
 The mesh can be found in the file "FineMesh.msh" in the Test Files folder, which contains 142,886 T6 elements (284,118 nodes).
-[[/Verification/images/2DProfile.jpg]] 
+[[/Verification/images/2DProfile.png]] 
 
 # Material Properties
 | Parameter | Symbol | Value |
