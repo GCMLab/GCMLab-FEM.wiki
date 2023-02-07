@@ -24,6 +24,8 @@ Tests performed on this code are documented here.
 
 [Bernoulli Cantilever Beam](Bernoulli-Cantilever-Beam)
 
+[Circular Inclusion Problem](Circular-Inclusion-Problem)
+
 Test cases to be solved in future versions of the program:
 
 [Analytical Solution A](Analytical-Solution-A)
@@ -37,5 +39,3 @@ Test cases to be solved in future versions of the program:
 
 [Analytical Solution D](Analytical-Solution-D)
         (Flow and heat transfer a porous structure with partial heating and evaporation on the upper surface)
-
-[Circular Inclusion Problem](Circular-Inclusion-Problem)
