@@ -39,3 +39,6 @@ Test cases to be solved in future versions of the program:
 
 [Analytical Solution D](Analytical-Solution-D)
         (Flow and heat transfer a porous structure with partial heating and evaporation on the upper surface)
+
+## Profile Problems
+[2D Profile Problem](2D-Profile-Problem)
