@@ -13,7 +13,7 @@ The mesh can be found in the file "FineMesh.msh" in the Test Files folder, which
 
 Plane stress conditions applied. **L2 Projection** is used for the computation of the stress and strain fields. 
 
-# Boundary conditions
+# Boundary Conditions
 Displacement is prescribed at the bottom of the section, as shown in the figure above. 
 
 Horizontal displacement: $u_{x}(x,y=0m) = 0m$
