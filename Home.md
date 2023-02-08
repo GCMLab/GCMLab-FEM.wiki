@@ -11,5 +11,5 @@ For more information, review the following pages:
 
 **[Verification](Verification)**
 
-**[Profile](Profile)**
+**[Profile](2D-Profile-Problem)**
 
