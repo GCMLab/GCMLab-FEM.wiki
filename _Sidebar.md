@@ -57,3 +57,9 @@
    * [Adding Equations to the Wiki](Adding-Equations-to-the-Wiki)
 
 </details>
+
+<details><summary><strong><a href="Profile">Profile</a></strong></summary>
+
+   * [2D Profile Problem](2D-Profile-Problem)
+
+     </details
