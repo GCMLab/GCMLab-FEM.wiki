@@ -10,3 +10,5 @@ For more information, review the following pages:
 **[Developer Guide](Developer-Guide)**
 
 **[Verification](Verification)**
+
+**[Profile](Profile)**
