@@ -9,6 +9,7 @@
    * <details><summary><a href="Features">Features</a></summary>
 
       * [Governing equations](Governing-equations)
+      * [Material models](Material-models)
 
      </details
 
