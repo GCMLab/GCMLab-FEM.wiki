@@ -4,8 +4,11 @@ The stress field is related to the elastic strains through the constitutive law,
 
 in which <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}" />  is the 4<sup>th</sup> order linear elasticity tensor.
 
-The following options are supported:
+### Input Properties
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" />  
 
+### Options
 * One-dimensional problems: 
 
     ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}=E" /> 
