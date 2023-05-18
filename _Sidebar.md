@@ -45,7 +45,13 @@
 
    * <details><summary><strong>Analytical Solutions</strong></summary>
 
+      * [Plate with hole under tension](Analytical-Solution---Plate-with-hole-under-tension)
+      * [Bernoulli Cantilever Beam](Bernoulli-Cantilever-Beam)
+      * [Circular Inclusion Problem](Circular-Inclusion-Problem)
+      * [Transient Analysis of Elastic Cantilever Bar](Analytical-Solution-for-Transient-Analysis-of-Elastic-Bar)
+
       </details>
+
 
 </details>
 
