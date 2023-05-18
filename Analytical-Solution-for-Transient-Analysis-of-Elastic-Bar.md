@@ -33,7 +33,7 @@ $u(x=L,y,t) = \frac{F}{C^{2}+E^{2}}*\left(Esin(t)-Ccos(t)\left(1-e^{-Et/C}\right
 
 where, F = 2100 KN, C is the damping coefficient, E is the Young's Modulus. 
 
-It should be mentioned that the numerical solution compares the displacement at the midpoint in the y-direction of the beam (i.e., node 863) over time with the analytical solution. 
+It should be mentioned that the numerical solution compares the displacement at the midpoint in the y-direction of the beam at the free-end (i.e., node 863) over time with the analytical solution. 
 
 
 
