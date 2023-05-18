@@ -1,5 +1,5 @@
 # Geometry, Mesh, and Properties
-Square domain. 1 m long, 1.0 m tall. Q4 elements. 20 elements along the length x 20 elements across the height.
+Rectangular domain. 1 m long, 0.1 m tall. Q4 elements. 20 elements along the length x 20 elements across the height.
 
 # Material Properties
 | Parameter             | Symbol       | Value              |
