@@ -26,6 +26,10 @@ Tests performed on this code are documented here.
 
 [Circular Inclusion Problem](Circular-Inclusion-Problem)
 
+[Transient Analysis of Elastic Cantilever Bar](Analytical-Solution-for-Transient-Analysis-of-Elastic-Bar)
+        (Transient Analysis of 2D Elastic Bar)
+
+
 Test cases to be solved in future versions of the program:
 
 [Analytical Solution A](Analytical-Solution-A)
@@ -39,9 +43,6 @@ Test cases to be solved in future versions of the program:
 
 [Analytical Solution D](Analytical-Solution-D)
         (Flow and heat transfer a porous structure with partial heating and evaporation on the upper surface)
-
-[Analytical Solution E](Analytical-Solution-for-Transient-Analysis-of-Elastic-Bar)
-        (Transient Analysis of 2D Elastic Bar)
 
 ## Profile Problems
 [2D Profile Problem](2D-Profile-Problem)
