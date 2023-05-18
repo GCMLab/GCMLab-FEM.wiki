@@ -27,8 +27,6 @@ Tests performed on this code are documented here.
 [Circular Inclusion Problem](Circular-Inclusion-Problem)
 
 [Transient Analysis of Elastic Cantilever Bar](Analytical-Solution-for-Transient-Analysis-of-Elastic-Bar)
-        (Transient Analysis of 2D Elastic Bar)
-
 
 Test cases to be solved in future versions of the program:
 
