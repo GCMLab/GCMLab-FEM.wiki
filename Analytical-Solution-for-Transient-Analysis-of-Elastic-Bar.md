@@ -20,7 +20,7 @@ Plane stress conditions applied.
 | Length ($L$)                 | $1m$   
 
 # Boundary and Initial Conditions
-B.C $\rightarrow$ $u(x=0,y,t) = 0$, $u*x=0,y=0,t) = 0$
+B.C $\rightarrow$ $u(x=0,y,t) = 0$, $u(x=0,y=0,t) = 0$
 
 I.C $\rightarrow$ $u(x,y,t=0) = 0
 
