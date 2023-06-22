@@ -8,6 +8,9 @@ The modulus of elasticity is a non-linear softening law according to the first i
 
 > <img src="https://latex.codecogs.com/svg.image?\inline&space;&space;E&space;=&space;E_0&space;-&space;E_1&space;I_1^2"/>
 
+### Usage Warning
+As of June 2023, the softening model fails to converge beyond the ultimate strength of the component under analysis. It cannot consistently capture post-peak softening behaviour.
+
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E_1" />  \
