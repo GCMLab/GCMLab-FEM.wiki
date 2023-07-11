@@ -35,3 +35,19 @@ where, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space
 ## Example: 2D Shear Problem
 [[/Verification/images/2D_Shear_Problem.png]] 
 
+T3 elements used.
+
+# Material properties
+| Parameter | Symbol | Value |
+| --- | --- | --- |
+| Young's Modulus | $E$ |1 GPa |
+| Poisson's Ratio | $\nu$ | 0.25   |
+| Damping Coefficient | $\eta$ | $100\text{ }MN\cdot s/m$ |
+
+# Initial and Boundary Conditions
+$u_{x}(x=0m,y,t) = 0 m$
+$u_{y}(x=0m,y,t) = 0 m$
+$u(x,y,t = 0s) = 0 m$
+$t = [0,10s]$
+
+
