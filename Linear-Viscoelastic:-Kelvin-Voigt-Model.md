@@ -33,4 +33,21 @@ where, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space
     ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}&space;=&space;\dfrac{E}{1&space;-&space;\nu^2}\begin{bmatrix}&space;1&space;&&space;\nu&space;&&space;0\\&space;\nu&space;&&space;1&space;&&space;0\\&space;0&space;&&space;0&space;&&space;\dfrac{1-\nu}{2}&space;\end{bmatrix}" /> 
 
 ## Example: 2D Shear Problem
-[[/Verification/images/2D_Shear_Problem.png]]
+[[/Verification/images/2D_Shear_Problem.png]] 
+
+T3 elements used.
+
+# Material properties
+| Parameter | Symbol | Value |
+| --- | --- | --- |
+| Young's Modulus | $E$ |1 GPa |
+| Poisson's Ratio | $\nu$ | 0.25   |
+| Damping Coefficient | $\eta$ | $100\text{ }MN\cdot s/m$ |
+
+# Initial and Boundary Conditions
+$u_{x}(x=0m,y,t) = 0 m$
+$u_{y}(x=0m,y,t) = 0 m$
+$u(x,y,t = 0s) = 0 m$
+$t = [0,10s]$
+
+
