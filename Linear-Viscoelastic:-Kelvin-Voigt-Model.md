@@ -55,8 +55,9 @@ B.C $\rightarrow u_{x}(x=0,y,t) = 0$, $u_{y}(x=0,y,t) = 0$
 I.C $\rightarrow u_{x}(x,y,t=0) = 0$, $u_{y}(x,y,t=0) = 0$
 
 ## Numerical Results
-[[/Verification/images/2D_Shear_Problem_Disp_Time.png]] 
+Displacement over the time interval of 0 to 10s. 
 ![Animated GIF](./Verification/images/Shear_Problem.gif)
+[[/Verification/images/2D_Shear_Problem_Disp_Time.png]] 
 
 
 
