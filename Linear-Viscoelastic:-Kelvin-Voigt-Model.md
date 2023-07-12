@@ -35,19 +35,32 @@ where, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space
 ## Example: 2D Shear Problem
 [[/Verification/images/2D_Shear_Problem.png]] 
 
-T3 elements used.
 
-# Material properties
+T3 elements used over temporal domain of t = [0,10s].
+
+## Simulation Parameters
 | Parameter | Symbol | Value |
 | --- | --- | --- |
 | Young's Modulus | $E$ |1 GPa |
 | Poisson's Ratio | $\nu$ | 0.25   |
 | Damping Coefficient | $\eta$ | $100\text{ }MN\cdot s/m$ |
+| Start Time | $t_{0}$ | 0s |
+| End Time | $t_{end}$ | 10s |
+| Time-Step | $\Delta t$ | 0.02s |
+| Integration Parameter | $\alpha$ | 0.5 |
 
-# Initial and Boundary Conditions
-$u_{x}(x=0m,y,t) = 0 m$
-$u_{y}(x=0m,y,t) = 0 m$
-$u(x,y,t = 0s) = 0 m$
-$t = [0,10s]$
+
+## Initial and Boundary Conditions
+B.C $\rightarrow u_{x}(x=0,y,t) = 0$, $u_{y}(x=0,y,t) = 0$  
+I.C $\rightarrow u_{x}(x,y,t=0) = 0$, $u_{y}(x,y,t=0) = 0$
+
+## Numerical Results
+[[/Verification/images/2D_Shear_Problem_Disp_Time.png]] 
+![Animated GIF](./Verification/images/Shear_Problem.gif)
+
+
+
+
+
 
 
