@@ -48,6 +48,7 @@ T3 elements used over temporal domain of t = [0,10s].
 | End Time | $t_{end}$ | 10s |
 | Time-Step | $\Delta t$ | 0.02s |
 | Integration Parameter | $\alpha$ | 0.5 |
+| Thickness | $t$ | 1m |
 
 
 ## Initial and Boundary Conditions
@@ -57,6 +58,7 @@ I.C $\rightarrow u_{x}(x,y,t=0) = 0$, $u_{y}(x,y,t=0) = 0$
 ## Numerical Results
 Displacement over the time interval of 0 to 10s. 
 ![Animated GIF](./Verification/images/Shear_Problem.gif)
+Displacement over the time interval of 0 to 10s at x = 0.5m, y = 0.9m. 
 [[/Verification/images/2D_Shear_Problem_Disp_Time.png]] 
 
 
