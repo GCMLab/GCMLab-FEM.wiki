@@ -57,7 +57,7 @@ I.C $\rightarrow u_{x}(x,y,t=0) = 0$, $u_{y}(x,y,t=0) = 0$
 
 ## Numerical Results
 Displacement over the time interval of 0 to 10s. 
-![Animated GIF](./Verification/images/Shear_Problem.gif)
+![Animated GIF](./Verification/images/warp_dynamic_manufactured.gif)
 Displacement over the time interval of 0 to 10s at x = 0.5m, y = 0.9m. 
 [[/Verification/images/2D_Shear_Problem_Disp_Time.png]] 
 
