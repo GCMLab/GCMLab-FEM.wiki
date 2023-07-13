@@ -9,10 +9,6 @@ The fully discretized weak form is the following,
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;{C}\left[&space;d^{n+1}-&space;d^{n}\right]&space;=&space;\left[(1-\beta)(f^{n}-Kd^{n})+\beta(f^{n+1}-Kd^{n+1})\right]" /> 
 where, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; C" /> is the damping matrix, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; K" /> is the stiffness matrix, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; F" /> is external force vector, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\Delta t" /> is the time-step and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\beta" /> is the time-step parameter. 
 
-It should be mentioned that the Damping Matrix (C) is computed as follows:
-
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C&space;=&space;\sum_{ne}^{e}\int_{V}B^{e,T}\eta B^{e}dV" />
-
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  \
