@@ -1,0 +1,38 @@
+The stress field is related to the strains and the strain rate through the constitutive law, 
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma&space;=&space;\mathbf{\sigma_{Elastic}}&space;+&space;\mathbf{\sigma_{Viscous}}\\" /> 
+
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma&space;=&space;\mathbf{D}\colon\boldsymbol\varepsilon&space;+&space;\mathbf{C}{\dot{\varepsilon}}" /> 
+
+in which <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}" />  is the 4<sup>th</sup> order linear elasticity tensor and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{C}" /> is the damping  coefficient. 
+
+The fully discretized weak form is the following, 
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;{C}\left[&space;d^{n+1}-&space;d^{n}\right]&space;=&space;\left[(1-\beta)(f^{n}-Kd^{n})+\beta(f^{n+1}-Kd^{n+1})\right]" /> 
+where, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; C" /> is the damping matrix, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; K" /> is the stiffness matrix, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; F" /> is external force vector, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\Delta t" /> is the time-step and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\beta" /> is the time-step parameter. 
+
+### Input Properties
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" />  
+
+### Options
+
+* One-dimensional problems: 
+
+    ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}=E" /> 
+   
+* Two-dimensional problems: 
+
+    **Plane strain**
+
+    ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}&space;=&space;\dfrac{E}{(1&plus;\nu)(1-2\nu)}\begin{bmatrix}&space;1&space;-&space;\nu&space;&&space;\nu&space;&&space;0\\&space;\nu&space;&&space;1&space;-&space;\nu&space;&&space;0\\&space;0&space;&&space;0&space;&&space;\dfrac{1-2\nu}{2}&space;\end{bmatrix}" /> 
+   
+    in which <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" /> is Poisson's ratio.
+
+    **Plane stress**
+
+    ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}&space;=&space;\dfrac{E}{1&space;-&space;\nu^2}\begin{bmatrix}&space;1&space;&&space;\nu&space;&&space;0\\&space;\nu&space;&&space;1&space;&&space;0\\&space;0&space;&&space;0&space;&&space;\dfrac{1-\nu}{2}&space;\end{bmatrix}" /> 
+
+
+
+
+
