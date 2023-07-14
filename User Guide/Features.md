@@ -1,7 +1,5 @@
 [Material Models](Material-Models)
 
-[Time Dependent Solver](Time-Dependent-Solver)
-
 ## Governing equation
 
 * Quasi-static solid deformation
