@@ -2,9 +2,7 @@ The dynamic solver is based on the $\alpha$-Method by Hilber-Huges and Taylor [1
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol{M}\textbf{a}_{n&plus;1}&plus;(1&plus;\alpha)(\textbf{K}\textbf{d}_{n&plus;1}&plus;\textbf{C}\textbf{v}_{n&plus;1})-\alpha(\textbf{K}\textbf{d}_{n}&plus;\textbf{C}\textbf{v}_{n})=\textbf{F}(t_{n&plus;1}&plus;\alpha\Delta&space;t)" /> 
 $$\textbf{M} \textbf{a}_{n+1} + ( 1 + \alpha ) (\textbf{K} \textbf{d} + \textbf{C} \textbf{v})$$
 
-$$\textbf{M} \textbf{a}_{n+1} + (1 + \alpha)(\textbf{K} \textbf{d}_{n+1} + \textbf{C} \textbf{v}_{n+1})$$
-
-$$ **M** **a**_{n+1} + (1 + α)(**K** **d**_{n+1} + **C** **v**_{n+1} $$
+$$\mathbf{M} \mathbf{a}_{n+1} + (1 + \alpha)(\mathbf{K} \mathbf{d}_{n+1} + \mathbf{C} \mathbf{v}_{n+1})$$
 
 $$Y_n = Y_{n-1}+{{(d/n)}sin(θ\pm n*Δ)}.$$  
 
