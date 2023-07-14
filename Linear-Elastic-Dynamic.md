@@ -1,5 +1,5 @@
 The dynamic solver is based on the $\alpha$-Method by Hilber-Huges and Taylor [1]. The discrete form of the balance of linear momentum is expressed as 
-><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol{M}\textbf{a}_{n+1} + (1+\alpha)(\textbf{K}\textbf{d}_{n+1}+\textbf{C}\textbf{v}_{n+1}) - \alpha(\textbf{K}\textbf{d}_{n}+\textbf{C}\textbf{v}_{n}) = \textbf{F}(t_{n+1}+&space\alpha\Delta t)" /> 
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol{M}\textbf{a}_{n+1} + (1+\alpha)(\textbf{K}\textbf{d}_{n+1}+\textbf{C}\textbf{v}_{n+1}) /> 
 
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma&space;=&space;\mathbf{D}\colon\boldsymbol\varepsilon&space;+&space;\mathbf{C}{\dot{\varepsilon}}" /> 
 
