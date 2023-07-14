@@ -1,11 +1,11 @@
 # Manufactured solution
 This test calculates the response for a plane stress manufacture solution in which the displacements in the $x$ and $y$ directions are
 
-$$ u(x\_1, x\_2, t) = - \cfrac{1}{1000} \sin{\left( \cfrac{1}{2} \pi x\_1 \right) } \sin{\left(\cfrac{1}{2}\pi x\_2\right)} \sin{\left( 2\pi t\right)} $$
+$$ u(x, y, t) = - \cfrac{1}{1000} \sin{\left( \cfrac{1}{2} \pi x \right) } \sin{\left(\cfrac{1}{2}\pi y\right)} \sin{\left( 2\pi t\right)} $$
 
-$$ v(x\_1, x\_2, t) =  \cfrac{1}{1000} \cos{\left( \cfrac{1}{2} \pi x\_1 \right) } \cos{\left(\cfrac{1}{2}\pi x\_2\right)} \cos{\left( 2\pi t\right)} $$
+$$ v(x, y, t) =  \cfrac{1}{1000} \cos{\left( \cfrac{1}{2} \pi x \right) } \cos{\left(\cfrac{1}{2}\pi y\right)} \cos{\left( 2\pi t\right)} $$
 
-By substituting $u(x\_1, x\_2, t)$ and $v(x\_1, x\_2, t)$ into the governing equations
+By substituting $u(x, y, t)$ and $v(x, y, t)$ into the governing equations
 
 $$ \nabla \cdot \boldsymbol{\sigma} + \textbf{b} = \rho \ddot{\textbf{u}}, $$
 
@@ -15,9 +15,10 @@ $$ \boldsymbol{\sigma} = \textbf{D} \boldsymbol{\varepsilon}, $$
 
 so that the body forces of the system are obtained as:
 
-$$ b_x(x_1, x_2, t) =  \frac{\pi^2}{16000(\nu^2 - 1)} \sin\left(\frac{1}{2} \pi x_1\right) \sin\left(\frac{1}{2} \pi x_2\right) \left[\left(64\rho(\nu^2  - 1) + E(5 - \nu ) \right) \sin(2\pi t) + 3E\left(\nu + \frac{1}{3} \right) \cos(2\pi t)\right] $$
+$$ b_x(x, y, t) =  \frac{\pi^2}{16000(\nu^2 - 1)} \sin\left(\frac{1}{2} \pi x\right) \sin\left(\frac{1}{2} \pi y\right) \left[\left(64\rho(\nu^2  - 1) + E(5 - \nu ) \right) \sin(2\pi t) + 3E\left(\nu + \frac{1}{3} \right) \cos(2\pi t)\right] $$
 
-$$ b_y(x_1, x_2, t) = \frac{\pi^2}{16000(\nu^2 - 1)} \cos\left(\frac{1}{2} \pi x_1\right) \cos\left(\frac{1}{2} \pi x_2\right) \left[\left(64\rho( 1 -\nu^2 ) + E( \nu - 5 ) \right) \cos(2\pi t) - 3E\left( \nu + \frac{1}{3} \right) \sin(2\pi t)\right] $$
+$$ b_y(x, y, t) = \frac{\pi^2}{16000(\nu^2 - 1)} \cos\left(\frac{1}{2} \pi x\right) \cos\left(\frac{1}{2} \pi y\right) \left[\left(64\rho( 1 -\nu^2 ) + E( \nu - 5 ) \right) \cos(2\pi t) - 3E\left( \nu + \frac{1}{3} \right) \sin(2\pi t)\right] $$
+
 
 # Geometry and Mesh
 The domain is a $1 \times 1 ~\text{m}^2$ square. The element type is Q4. Three uniform meshes where used:
