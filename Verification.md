@@ -18,6 +18,8 @@ Tests performed on this code are documented here.
 
 [Manufactured Solution Q9](Manufactured-Solution-Q9)
 
+[Manufactured Solution Q4 for Dynamic problem](Manufactured-Solution-Q4-dynamic)
+
 ## Analytical Solutions
 
 [Plate with hole under tension](Analytical-Solution---Plate-with-hole-under-tension)
