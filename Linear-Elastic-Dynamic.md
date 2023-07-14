@@ -4,7 +4,7 @@ $$\textbf{M} \textbf{a}\_{n+1} + ( 1 + \alpha ) (\textbf{K} \textbf{d}\_{n+1} + 
 
 where $\textbf{a}$ is the acceleration, $\textbf{v}$ is the velocity, and $\textbf{d}$ is the displacement at times $n$ or $n+1$, $\Delta t$ is the time step, $\textbf{F}$ is the vector of external forces, $\textbf{M}$ is the mass matrix, $\textbf{K}$ is the stiffness matrix, and $\textbf{C}$ is the damping matrix. The next equations are used to compute $\textbf{d}\_{n+1}$ and $\textbf{v}\_{n+1}$
 
-$$ \textbf{d}\_{n+1} = d_n + \Delta t \textbf{v}\_n + \large{{\Delta t^2}\over{2}}\left[ (1-2\beta )\textbf{a}\_n + 2\beta \textbf{a}\_{n+1}\right],$$
+$$ \textbf{d}\_{n+1} = d_n + \Delta t \textbf{v}\_n + \normalsize{{\Delta t^2}\over{2}}\left[ (1-2\beta )\textbf{a}\_n + 2\beta \textbf{a}\_{n+1}\right],$$
 $$ \textbf{v}\_{n+1} = \textbf{v}_n + \Delta t \left[ (1-\gamma )\textbf{a}\_n + \gamma \textbf{a}\_{n+1}\right],$$
 
 in which 
