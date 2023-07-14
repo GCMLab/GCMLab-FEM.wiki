@@ -10,7 +10,7 @@ $$ \textbf{v}\_{n+1} = \textbf{v}_n + \Delta t \left[ (1-\gamma )\textbf{a}\_n +
 in which 
 $$\gamma = \frac{1}{2} - \alpha,$$
 $$\beta = \dfrac{\left(1- \alpha  \right)^2}{4},$$
-$$\beta = {\left(1- \alpha  \right)^2}\over{4},$$
+$$\beta = {\left(1- \alpha  \right)^2} \over {4},$$
 
 with $\gamma \in \left[-\frac{1}{3}, 0 \right]$ to ensure the method is unconditionally stable and second-order accurate. 
 
