@@ -1,4 +1,4 @@
-The dynamic solver is based on the $\alpha$ Method
+The dynamic solver is based on the $\alpha$-Method by Hilber-Huges and Taylor [1]
 
 The stress field is related to the strains and the strain rate through the constitutive law, 
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma&space;=&space;\mathbf{\sigma_{Elastic}}&space;+&space;\mathbf{\sigma_{Viscous}}\\" /> 
@@ -63,4 +63,6 @@ Displacement over the time interval of 0 to 10s.
 Displacement over the time interval of 0 to 10s at x = 0.5m, y = 0.9m. 
 [[/Verification/images/2D_Shear_Problem_Disp_Time.png]] 
 
-
+## References
+[1] Hughes, Thomas J. R.. (2000). Finite Element Method - Linear Static and Dynamic Finite Element Analysis - 9.3.3.3 α-Method (Hilber-Hughes-Taylor Method). Dover Publications. Retrieved from
+https://app.knovel.com/hotlink/pdf/id:kt00B6PNT1/finite-element-method/method-hilber-hughes
