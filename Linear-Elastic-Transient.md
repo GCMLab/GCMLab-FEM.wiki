@@ -9,7 +9,8 @@ C is defined as follows, where <img src="https://latex.codecogs.com/svg.latex?\i
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" />  
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" /> \ 
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\beta" />  
 
 ### Options
 
