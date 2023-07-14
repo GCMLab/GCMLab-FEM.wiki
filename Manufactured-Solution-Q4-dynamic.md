@@ -52,13 +52,22 @@ The boundary conditions are ﬁxed at their manufactured solution values on all 
 
 The initial conditions are prescribed as zero at all but the external nodes where the boundary conditions are set according to the manufacture solution.
 
-## Displacement at $t=5s$
-[[/Verification/images/Transient_Test_Case_t=5.jpeg]] 
+# Results for Mesh 3
 
-## Displacement at $t=10s$
-[[/Verification/images/Transient_Test_Case_t=10.jpeg]] 
+## Magnitude of displacements
+[[/Verification/images/mesh_3_displacement.gif]] 
+## Displacements on $x$
+[[/Verification/images/mesh_3_displacement_X.gif]] 
+## Displacements on $y$
+[[/Verification/images/mesh_3_displacement_Y.gif]] 
+## Warped system (factor = 100)
+[[/Verification/images/mesh_3_distorted.gif]] 
+## Displacements across the domain along the line $y = 0.51~m$
+[[/Verification/images/mesh_3_line.gif]] 
+# Comparison of results for different meshes
+[[/Verification/images/X.jpeg]] 
+[[/Verification/images/Y.jpeg]] 
 
-## Comparison between Backward Euler, Crank-Nicolson and 1D Exact Solution 
-[[/Verification/images/Transient_Axial_Displacement_vs._Length.png]] 
+
 
 
