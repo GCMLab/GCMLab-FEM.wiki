@@ -16,6 +16,7 @@ $$\beta = \dfrac{\left(1- \alpha  \right)^2}{4},$$
 with $\gamma \in \left[-\frac{1}{3}, 0 \right]$ to ensure the method is unconditionally stable and second-order accurate. A second order backwards difference approximation was used to compute $\textbf{d}\_n$ and $\textbf{v}\_n$ as
 
 $$\textbf{d}\_n = \frac{1}{2\Delta t} \left(3\textbf{d}\_n - 4\textbf{d}\_{n-1} + \textbf{d}\_{n-2} \right) $$
+
 $$\textbf{a}\_n = \frac{1}{\Delta t^2} \left(2\textbf{d}\_n - 5\textbf{d}\_{n-1} + 4\textbf{d}\_{n-2} + \textbf{d}\_{n-3} \right) $$
 
 ## References
