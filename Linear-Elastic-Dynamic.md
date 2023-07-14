@@ -8,8 +8,7 @@ where $\textbf{a}$ is the acceleration, $\textbf{v}$ is the velocity, and $\text
 
 $$ \textbf{d}\_{n+1} = d_n + \Delta t \textbf{v}\_n + \normalsize{{\Delta t^2}\over{2}}\left[ (1-2\beta )\textbf{a}\_n + 2\beta \textbf{a}\_{n+1}\right]
  = \textbf{d}\_n\^* + \Delta t^2 \beta \textbf{a}\_{n+1}$$
-$$ \textbf{v}\_{n+1} = \textbf{v}_n + \Delta t \left[ (1-\gamma )\textbf{a}\_n + \gamma \textbf{a}\_{n+1}\right] 
- = \textbf{v}\_n\^* + \frac{\gamma}{\Delta t \beta}\left(\textbf{d}\_{n+1} -\textbf{d}\_n\^* \right),$$
+$$ \textbf{v}\_{n+1} = \textbf{v}_n + \Delta t \left[ (1-\gamma )\textbf{a}\_n + \gamma \textbf{a}\_{n+1}\right]  = \textbf{v}\_n\^* + \frac{\gamma}{\Delta t \beta}\left(\textbf{d}\_{n+1} -\textbf{d}\_n\^* \right),$$
 
 in which 
 $$\gamma = \frac{1}{2} - \alpha,$$
