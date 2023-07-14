@@ -4,6 +4,9 @@ where $\textbf{a}$ is the acceleration, $\textbf{v}$ is the velocity, and $\text
 
 $$\boldsymbol{M}\textbf{a}_{n+1}+\textbf{M} \textbf{d}$$
 
+><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol{M}\textbf{a}_{n&plus;1}&plus;\textbf{M}\textbf{d}" /> 
+
+
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma&space;=&space;\mathbf{D}\colon\boldsymbol\varepsilon&space;+&space;\mathbf{C}{\dot{\varepsilon}}" /> 
 
 in which <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{D}" />  is the 4<sup>th</sup> order linear elasticity tensor and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\mathbf{C}" /> is the damping  coefficient. 
