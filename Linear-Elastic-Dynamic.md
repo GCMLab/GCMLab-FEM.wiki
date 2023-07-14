@@ -4,7 +4,7 @@ $$\textbf{M} \textbf{a}_{n+1} + ( 1 + \alpha ) (\textbf{K} \textbf{d} + \textbf{
 
 $$\mathbf{M} \mathbf{a}_{n+1} + (1 + \alpha)(\mathbf{K} \mathbf{d} + \mathbf{C} \mathbf{v})$$
 
-$$Y_n = Y_{n-1}+{{(d/n)}sin(θ\pm n*Δ)}.$$  
+$$Y_n = \textbf{M}_{n-1}+{{(d/n)}sin(θ\pm n*Δ)}.$$  
 
 where $\textbf{a}$ is the acceleration, $\textbf{v}$ is the velocity, and $\textbf{d}$ is the displacement at times $n$ or $n+1$, $\Delta t$ is the time step, $\textbf{F}$ is the vector of external forces, $\textbf{M}$ is the mass matrix, $\textbf{K}$ is the stiffness matrix, and $\textbf{C}$ is the damping matrix. The next equations are used to compute $\textbf{d}_{n+1}$
 
