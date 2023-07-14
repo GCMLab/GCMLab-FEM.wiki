@@ -1,3 +1,5 @@
+## Formulation
+
 The dynamic solver is based on the $\alpha$-Method by Hilber-Huges and Taylor [1]. The discrete form of the balance of linear momentum is expressed as 
 
 $$\textbf{M} \textbf{a}\_{n+1} + ( 1 + \alpha ) (\textbf{K} \textbf{d}\_{n+1} + \textbf{C} \textbf{v}\_{n+1}) - \alpha (\textbf{K} \textbf{d}\_{n} + \textbf{C} \textbf{v}\_{n}) = \textbf{F}(t\_{n+1}+\alpha \Delta t),$$
