@@ -10,7 +10,8 @@ The fully discretized weak form is the following,
 where, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; C" /> is the damping matrix, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; K" /> is the stiffness matrix, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; F" /> is external force vector, <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\Delta t" /> is the time-step and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\beta" /> is the time-step parameter. 
 
 C is defined as follows, where <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space; \eta" />  is the damping coefficient of the element.
-><img src="https://latex.codecogs.com/svg.latex?\inline&space;{C}=&space;\sum_{ne}^{e}\int_{V}B^{eT}\eta^{e} B^{e}dV" />
+
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;{C}=&space;\sum_{ne}^{e}\int_{V}B^{eT}\eta^{e} B^{e}dV" />
 
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
