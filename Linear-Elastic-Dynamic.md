@@ -2,7 +2,7 @@ The dynamic solver is based on the $\alpha$-Method by Hilber-Huges and Taylor [1
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol{M}\textbf{a}_{n&plus;1}&plus;(1&plus;\alpha)(\textbf{K}\textbf{d}_{n&plus;1}&plus;\textbf{C}\textbf{v}_{n&plus;1})-\alpha(\textbf{K}\textbf{d}_{n}&plus;\textbf{C}\textbf{v}_{n})=\textbf{F}(t_{n&plus;1}&plus;\alpha\Delta&space;t)" /> 
 where $\textbf{a}$ is the acceleration, $\textbf{v}$ is the velocity, and $\textbf{d}$ is the displacement at times $n$ or $n+1$, $\Delta t$ is the time step, $\textbf{F}$ is the vector of external forces, $\textbf{M}$ is the mass matrix, $\textbf{K}$ is the stiffness matrix, and $\textbf{C}$ is the damping matrix. The next equations are used to compute $\textbf{d}_{n+1}$
 
-$$\boldsymbol{M}\textbf{a}_{n+1}$$
+$$\boldsymbol{M}\textbf{a}_{n+1}\plus$$
 
 ><img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\boldsymbol\sigma&space;=&space;\mathbf{D}\colon\boldsymbol\varepsilon&space;+&space;\mathbf{C}{\dot{\varepsilon}}" /> 
 
