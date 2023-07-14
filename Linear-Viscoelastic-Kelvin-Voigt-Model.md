@@ -15,8 +15,9 @@ C is defined as follows, where <img src="https://latex.codecogs.com/svg.latex?\i
 
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;E" /> \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" />  
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\nu" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\eta" />  \
+<img src="https://latex.codecogs.com/svg.image?\beta=\begin{cases}0.5\rightarrow\text{Crank-Nicolson}\\1.0\rightarrow\text{Backward-Euler}\\\end{cases}" />
 
 ### Options
 
