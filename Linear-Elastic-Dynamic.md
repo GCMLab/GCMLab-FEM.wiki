@@ -8,6 +8,7 @@ where $\textbf{a}$ is the acceleration, $\textbf{v}$ is the velocity, and $\text
 
 $$ \textbf{d}\_{n+1} = d_n + \Delta t \textbf{v}\_n + \normalsize{{\Delta t^2}\over{2}}\left[ (1-2\beta )\textbf{a}\_n + 2\beta \textbf{a}\_{n+1}\right]
  = \textbf{d}\_n\^* + \Delta t^2 \beta \textbf{a}\_{n+1},$$
+
 $$ \textbf{v}\_{n+1} = \textbf{v}_n + \Delta t \left[ (1-\gamma )\textbf{a}\_n + \gamma \textbf{a}\_{n+1}\right]  = \textbf{v}\_n\^* + \frac{\gamma}{\Delta t \beta} \left( \textbf{d}\_{n+1} -\textbf{d}\_n\^* \right),$$
 
 in which 
@@ -19,6 +20,10 @@ with $\gamma \in \left[-\frac{1}{3}, 0 \right]$ to ensure the method is uncondit
 $$\textbf{d}\_n = \frac{1}{2\Delta t} \left(3\textbf{d}\_n - 4\textbf{d}\_{n-1} + \textbf{d}\_{n-2} \right), $$
 
 $$\textbf{a}\_n = \frac{1}{\Delta t^2} \left(2\textbf{d}\_n - 5\textbf{d}\_{n-1} + 4\textbf{d}\_{n-2} + \textbf{d}\_{n-3} \right). $$
+
+Finally, a discrete system to solve for $\textbf{d}_{n+1}$ is obtained
+
+$$ \left[ \frac{1}{\Delta t}\textbf{M} + \frac{1+\alpha}{\Delta t \beta}\textbf{C} + (1+\alpha)\textbf{K} \right] \textbf{d}_{n+1} = \textbf{F}(t\_{n+1}+\alpha \Delta t) + \alpha(\textbf{K} \textbf{d}\_{n} + \textbf{C} \textbf{v}\_{n}) + \frac{1}{\Delta t^2 \beta}\textbf{M}\textbf{d}\_n^* - (1+\alpha)\textbf{C} \left( \textbf{v}\_n^* - \frac{\gamma}{\Delta t \beta}\textbf{d}\_n^*\right) $$
 
 ## References
 [1] Hughes, Thomas J. R.. (2000). Finite Element Method - Linear Static and Dynamic Finite Element Analysis - 9.3.3.3 α-Method (Hilber-Hughes-Taylor Method). Dover Publications. Retrieved from
