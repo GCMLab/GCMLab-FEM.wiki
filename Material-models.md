@@ -6,3 +6,4 @@
 * VE1 - [Viscoelastic: Kelvin Voigt Model](Linear-Viscoelastic-Kelvin-Voigt-Model)
 * TH1 - [Thermal Diffusion: Steady-State](Thermal-Diffusion)
 * TH2 - [Thermal Diffusion: Transient](Thermal-Diffusion-Transient)
+* TH3 - [Non-linear Thermal Diffusion: Transient](Thermal-Diffusion-Transient Nonlinear)
