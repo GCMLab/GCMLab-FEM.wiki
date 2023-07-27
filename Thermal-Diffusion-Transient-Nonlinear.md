@@ -11,12 +11,12 @@ $k = k_{0}+\alpha T^{n}$
 where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alpha$ and $n$ are diffusivity constants.
 
 ### Input Properties
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_1" />  \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_2" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_{0},11" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_{0},22" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\alpha_{11}" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\alpha_{22}" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;n" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  - heat capacity for transient case (specific heat * density)
-$k_{0}\\$
-$\alpha\\$
-$n$
 
 ### Options
 
