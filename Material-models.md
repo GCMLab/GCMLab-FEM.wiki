@@ -5,4 +5,4 @@
 * ST2 - [Softening Model via 1st Invariant](Softening-Model-1)
 * VE1 - [Viscoelastic: Kelvin Voigt Model](Linear-Viscoelastic-Kelvin-Voigt-Model)
 * TH1 - [Thermal Diffusion (Steady-State)](Thermal-Diffusion)
-* TH2 - [Thermal Diffusion (Transient)][Thermal-Diffusion (Transient)]
+* TH2 - [Thermal Diffusion: Transient)][Thermal-Diffusion-Transient]
