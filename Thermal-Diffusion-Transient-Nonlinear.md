@@ -14,10 +14,8 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_1" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_2" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  - heat capacity for transient case (specific heat * density)
-$k_{0}$
-
-$\alpha$
-
+$k_{0}\\$
+$\alpha\\$
 $n$
 
 ### Options
