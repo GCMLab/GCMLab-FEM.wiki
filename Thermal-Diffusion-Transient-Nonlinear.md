@@ -4,6 +4,10 @@ This model solves diffusion problems using a Fourier's Law constitutive equation
 
 in which  <img src="https://latex.codecogs.com/svg.image?\inline&space;s" /> is the body source term.
 
+where, 
+
+$k = k_{0}+\alpha T^{n}$
+
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_1" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_2" />  \
