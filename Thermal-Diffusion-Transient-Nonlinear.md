@@ -4,14 +4,19 @@ This model solves diffusion problems using a Fourier's Law constitutive equation
 
 in which  <img src="https://latex.codecogs.com/svg.image?\inline&space;s" /> is the body source term.
 
-where, 
+The model uses a nonlinear second-order orthotropic diffusivity tensor in the following form:
 
 $k = k_{0}+\alpha T^{n}$
+
+where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alpha$ and $n$ are diffusivity constants.
 
 ### Input Properties
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_1" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_2" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  - heat capacity for transient case (specific heat * density)
+$k_{0}$
+$\alpha$
+$n$
 
 ### Options
 
