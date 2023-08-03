@@ -33,7 +33,6 @@ $$k =
      0 & 1 
 \end{bmatrix}$$
    
-
     **Orthotropic**
 
 $$k = 
