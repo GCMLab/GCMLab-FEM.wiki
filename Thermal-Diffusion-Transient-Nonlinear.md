@@ -36,4 +36,8 @@ $$k =
 
     **Orthotropic**
 
-    ><img src="https://latex.codecogs.com/svg.image?\inline&space;k&space;=&space;\begin{bmatrix}k_{11}&space;&&space;0&space;\\0&space;&&space;k_{22}&space;&space;\\\end{bmatrix}" /> 
+$$k = 
+\begin{bmatrix}
+     k_{11} & 0\\ 
+     0 & k_{22} 
+\end{bmatrix}$$
