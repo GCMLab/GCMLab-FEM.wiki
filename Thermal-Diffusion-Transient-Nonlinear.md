@@ -27,13 +27,10 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 
   **Isotropic**
 
-  $$
-  k = 
-  \begin{bmatrix}
+  $$k = \begin{bmatrix} 
        1 & 0\\ 
        0 & 1 
-  \end{bmatrix}
-  $$
+  \end{bmatrix} $$
 
   **Orthotropic**
 
