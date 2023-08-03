@@ -19,7 +19,10 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  - heat capacity for transient case (specific heat * density)
 
 ### Options
+* One-dimensional problem:
 
+    ><img src="https://latex.codecogs.com/svg.image?\inline&space;k&space;=&space;k_{1}" /> 
+   
 * Two-dimensional problems: 
 
     **Isotropic**
