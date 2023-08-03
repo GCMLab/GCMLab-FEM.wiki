@@ -27,8 +27,7 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 
   **Isotropic**
 
-  $$
-  k = 
+  $$  k = 
   \begin{bmatrix}
        1 & 0\\ 
        0 & 1 
@@ -37,8 +36,7 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 
   **Orthotropic**
 
-  $$
-  k = 
+  $$  k = 
   \begin{bmatrix}
        k_{11} & 0\\ 
        0 & k_{22} 
