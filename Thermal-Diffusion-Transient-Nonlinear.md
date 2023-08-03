@@ -36,8 +36,8 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 
   $$k = 
   \begin{bmatrix}
-       \displaystyle k_{11} & 0\\ 
-       \displaystyle 0 & k_{22}\\
+       k_{11} & 0\\ 
+       0 & k_{22}\\
   \end{bmatrix}
   $$
 
