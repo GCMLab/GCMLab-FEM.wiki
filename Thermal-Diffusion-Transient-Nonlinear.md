@@ -34,10 +34,6 @@ where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alph
 
   **Orthotropic**
 
-  $$k = 
-  \begin{bmatrix}
-       k_{11} & 0\\ 
-       0 & k_{22}\\
-  \end{bmatrix} $$
+    ><img src="https://latex.codecogs.com/svg.image?\inline&space;k&space;=&space;\begin{bmatrix}&space;k_1&space;&&space;0&space;\\0&space;&&space;k_2&space;\\\end{bmatrix}&space;=&space;\begin{bmatrix}k_{xx}&space;&&space;0&space;\\0&space;&&space;k_{yy}&space;&space;\\\end{bmatrix}" /> 
 
 
