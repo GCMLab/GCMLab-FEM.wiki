@@ -11,10 +11,10 @@ $k = k_{0}+\alpha T^{n}$
 where, $k_{0}$ is the diffusivity at a reference temperature $[T/L^{2}]$, $\alpha$ and $n$ are diffusivity constants.
 
 ### Input Properties
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_{0,1}" />  \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_{0,2}" />  \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\alpha_{1}" />  \
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\alpha_{2}" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_{x0}" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;k_{y0}" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\alpha_{x}" />  \
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;\alpha_{y}" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;n" />  \
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\fn_cm&space;C" />  - heat capacity for transient case (specific heat * density)
 
