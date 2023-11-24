@@ -15,9 +15,9 @@ $$ \boldsymbol{\sigma} = \textbf{D} \boldsymbol{\varepsilon}, $$
 
 so that the body forces of the system are obtained as:
 
-$$ b_x(x, y, t) =  \frac{\pi^2}{16000(\nu^2 - 1)} \sin\left(\frac{1}{2} \pi x\right) \sin\left(\frac{1}{2} \pi y\right) \left[\left(64\rho(\nu^2  - 1) + E(5 - \nu ) \right) \sin(2\pi t) + 3E\left(\nu + \frac{1}{3} \right) \cos(2\pi t)\right] $$
+$$ b_x(x, y, t) =  \frac{\pi^2}{8000(\nu^2 - 1)} \sin\left(\frac{1}{2} \pi x\right) \sin\left(\frac{1}{2} \pi y\right) \left[\left(32\rho(\nu^2  - 1) + E(3 - \nu ) \right) \sin(2\pi t) + E\left(\nu + 1 \right) \cos(2\pi t)\right] $$
 
-$$ b_y(x, y, t) = \frac{\pi^2}{16000(\nu^2 - 1)} \cos\left(\frac{1}{2} \pi x\right) \cos\left(\frac{1}{2} \pi y\right) \left[\left(64\rho( 1 -\nu^2 ) + E( \nu - 5 ) \right) \cos(2\pi t) - 3E\left( \nu + \frac{1}{3} \right) \sin(2\pi t)\right] $$
+$$ b_y(x, y, t) = \frac{\pi^2}{8000(\nu^2 - 1)} \cos\left(\frac{1}{2} \pi x\right) \cos\left(\frac{1}{2} \pi y\right) \left[\left(32\rho( 1 -\nu^2 ) + E( \nu - 3 ) \right) \cos(2\pi t) - E\left( \nu + 1 \right) \sin(2\pi t)\right] $$
 
 
 # Geometry and Mesh
